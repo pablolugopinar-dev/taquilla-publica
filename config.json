@@ -1,6 +1,7 @@
 {
   "nombre": "Taquilla Pública",
   "lema": "Ayudas y contratos públicos para la cultura, cada lunes",
+  "url_suscripcion": "https://taquillapublica.beehiiv.com",
   "numero_inicial": 1,
   "contacto_bot": "CORREO_DE_CONTACTO",
   "dias_ventana": 7,

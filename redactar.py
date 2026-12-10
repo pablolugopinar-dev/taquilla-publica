@@ -25,8 +25,38 @@ SECCIONES = [
 ]
 
 
+DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+MENORES = {"de", "del", "la", "las", "el", "los", "y", "e", "en", "a", "al", "para", "por", "con"}
+
+
 def fecha_larga(d):
-    return f"{d.day} de {MESES[d.month - 1]} de {d.year}"
+    return f"{DIAS[d.weekday()]} {d.day} de {MESES[d.month - 1]} de {d.year}"
+
+
+def nombre_propio(s):
+    """«DIPUTACIÓN PROVINCIAL DE CORUÑA, A» -> «Diputación Provincial de A Coruña».
+    Solo toca los nombres escritos en mayúsculas; el resto se deja como viene."""
+    s = re.sub(r"\s+", " ", s or "").strip()
+    s = re.sub(r"\(\s*([^)]*?)\s*\)", r"(\1)", s)
+    letras = [c for c in s if c.isalpha()]
+    if not letras or sum(c.isupper() for c in letras) / len(letras) < 0.7:
+        return s
+    m = re.match(r"^(.*?), (A|O|EL|LA|LOS|LAS)$", s)
+    if m:  # nombres oficiales con el artículo al final
+        cuerpo, art = m.groups()
+        i = cuerpo.find(" DE ")
+        s = f"{cuerpo[:i]} DE §{art} {cuerpo[i + 4:]}" if i > 0 else f"§{art} {cuerpo}"
+
+    def palabra(w, primera):
+        if w.startswith("§"):
+            return w[1:].capitalize()
+        if w.startswith("(") and w.endswith(")"):
+            return w  # siglas entre paréntesis: (ICA)
+        if not primera and w.lower() in MENORES:
+            return w.lower()
+        return "/".join(p[:1].upper() + p[1:].lower() for p in w.split("/"))
+
+    return " ".join(palabra(w, k == 0) for k, w in enumerate(s.split(" ")))
 
 
 def euros(x):
@@ -47,11 +77,36 @@ def limpiar_titulo(t, maximo=200):
 
 def organo_corto(o):
     partes = [p for p in (o or "").split(" / ") if p]
-    return partes[-1].title() if partes else ""
+    return nombre_propio(partes[-1]) if partes else ""
 
 
 def ambito_corto(a):
-    return re.sub(r"\bES\d*\s*-\s*", "", a or "").title()
+    return nombre_propio(re.sub(r"\bES\d*\s*-\s*", "", a or ""))
+
+
+def texto_plazo(x, hoy):
+    p = (x.get("plazo") or "").strip()
+    if p and sum(c.isupper() for c in p) > 0.6 * max(1, sum(c.isalpha() for c in p)):
+        p = p.lower()
+    if not p:
+        fin = "consultar la convocatoria"
+        txt = f"plazo: {fin}"
+    elif re.match(r"^\d{1,2}[/.-]\d{1,2}[/.-]\d{4}", p) or re.match(r"^\d{1,2} de \w+ de \d{4}", p, re.I):
+        txt = f"cierra el {p}"
+    else:
+        txt = f"plazo: {p[:1].lower()}{p[1:]}"
+    if x.get("inicio") and x["inicio"] > hoy.isoformat():
+        txt = f"se abre el {dt.date.fromisoformat(x['inicio']).strftime('%d/%m/%Y')} · {txt}"
+    return txt
+
+
+def agrupar(items):
+    """Une convocatorias gemelas (mismo título, órgano y plazo), como las líneas de una misma resolución."""
+    grupos = {}
+    for x in items:
+        clave = (re.sub(r"\W+", " ", x["titulo"].lower()).strip()[:160], x.get("organo"), x.get("fin"), x.get("plazo"))
+        grupos.setdefault(clave, []).append(x)
+    return list(grupos.values())
 
 
 def numero_de(hoy):
@@ -59,17 +114,21 @@ def numero_de(hoy):
     return CONFIG.get("numero_inicial", 1) + len(previos)
 
 
-def item_md(x, hoy):
-    org = organo_corto(x["organo"]) if x["tipo"] == "ayuda" else (x["organo"] or "")
+def item_md(grupo, hoy):
+    x = grupo[0]
+    org = organo_corto(x["organo"]) if x["tipo"] == "ayuda" else nombre_propio(x["organo"] or "")
     amb = ambito_corto(x.get("ambito"))
     linea = f"**{limpiar_titulo(x['titulo'])}**  \n"
-    linea += f"{org}{' · ' + amb if amb else ''} · {euros(x.get('importe'))}  \n"
-    plazo = x.get("plazo") or "plazo: consultar la convocatoria"
-    if x.get("inicio") and x["inicio"] > hoy.isoformat():
-        plazo = f"se abre el {dt.date.fromisoformat(x['inicio']).strftime('%d/%m/%Y')} · cierra {plazo}"
+    if len(grupo) > 1 and any(g.get("importe") != x.get("importe") for g in grupo):
+        importes = f"{len(grupo)} líneas: " + ", ".join(euros(g.get("importe")) for g in grupo)
     else:
-        plazo = f"cierra {plazo}"
-    linea += f"{plazo} · [Ver ficha]({x['enlace']})"
+        importes = euros(x.get("importe")) + (" (sin IVA)" if x["tipo"] == "licitacion" and x.get("importe") else "")
+    linea += f"{org}{' · ' + amb if amb else ''} · {importes}  \n"
+    if len(grupo) == 1:
+        fichas = f"[Ver ficha]({x['enlace']})"
+    else:
+        fichas = "fichas " + ", ".join(f"[{g.get('num') or k + 1}]({g['enlace']})" for k, g in enumerate(grupo))
+    linea += f"{texto_plazo(x, hoy)} · {fichas}"
     return linea
 
 
@@ -83,28 +142,32 @@ def construir(hoy):
     pronto = [x for x in abiertas if x.get("fin") and hoy.isoformat() <= x["fin"] <= limite and x not in nuevas]
 
     n = numero_de(hoy)
-    md = [f"# {CONFIG['nombre']} · nº {n}", f"*{CONFIG['lema']}* · lunes {fecha_larga(hoy)}", ""]
-    md.append(f"Esta semana: **{len(ayudas)} ayudas nuevas** con plazo abierto o próximo, "
-              f"**{len(licit)} licitaciones** de cultura y eventos y **{len(pronto)} plazos que cierran** en dos semanas.")
+    md = [f"# {CONFIG['nombre']} · nº {n}", f"*{CONFIG['lema']}* · {fecha_larga(hoy)}", ""]
+    cifras = [f"**{len(ayudas)} ayudas nuevas** con plazo abierto o próximo"]
+    if licit:
+        cifras.append(f"**{len(licit)} licitaciones** de cultura y eventos")
+    if pronto:
+        cifras.append(f"**{len(pronto)} plazos que cierran** en dos semanas")
+    md.append("Esta semana: " + (", ".join(cifras[:-1]) + " y " + cifras[-1] if len(cifras) > 1 else cifras[0]) + ".")
     md.append("")
     md.append("<!-- ENTRADILLA: 2-3 frases con lo más destacado (la escribe Claude y la revisa Pablo) -->")
     md.append("")
 
     usadas = set()
     for seg, titulo in SECCIONES:
-        grupo = [x for x in ayudas if seg in x["segmentos"] and x["id"] not in usadas]
-        if not grupo:
+        seleccion = [x for x in ayudas if seg in x["segmentos"] and x["id"] not in usadas]
+        if not seleccion:
             continue
-        grupo.sort(key=lambda x: -(x.get("importe") or 0))
+        grupos = sorted(agrupar(seleccion), key=lambda g: -sum(x.get("importe") or 0 for x in g))
         md += [f"## {titulo}", ""]
-        for x in grupo:
-            md += [item_md(x, hoy), ""]
-            usadas.add(x["id"])
+        for g in grupos:
+            md += [item_md(g, hoy), ""]
+            usadas.update(x["id"] for x in g)
 
     if licit:
         md += ["## Licitaciones de cultura, espectáculos y eventos", ""]
-        for x in licit:
-            md += [item_md(x, hoy), ""]
+        for g in agrupar(licit):
+            md += [item_md(g, hoy), ""]
 
     if pronto:
         md += ["## Cierran en los próximos 14 días", ""]
@@ -123,7 +186,7 @@ def construir(hoy):
         f"{hoy.strftime('%d/%m/%Y')}. {CONFIG['nombre']} es un servicio independiente: ni la IGAE ni la Plataforma "
         f"participan en él ni lo patrocinan.",
         "",
-        "¿Te lo han reenviado? Suscríbete gratis en {{ENLACE_SUSCRIPCION}}.",
+        f"¿Te lo han reenviado? Suscríbete gratis en {CONFIG.get('url_suscripcion', '')}.",
     ]
     return "\n".join(md) + "\n", {"numero": n, "ayudas": len(ayudas), "licitaciones": len(licit), "cierran": len(pronto)}
 
