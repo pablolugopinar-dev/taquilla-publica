@@ -75,7 +75,8 @@ def item_md(x, hoy):
 
 def construir(hoy):
     abiertas = json.loads((DATA / "abiertas.json").read_text(encoding="utf-8"))
-    nuevas = [x for x in abiertas if x.get("vista_por_primera_vez") == hoy.isoformat()]
+    inicio = (hoy - dt.timedelta(days=CONFIG["dias_ventana"])).isoformat()
+    nuevas = [x for x in abiertas if inicio < x.get("vista_por_primera_vez", "") <= hoy.isoformat()]
     ayudas = [x for x in nuevas if x["tipo"] == "ayuda"]
     licit = sorted((x for x in nuevas if x["tipo"] == "licitacion"), key=lambda x: (x.get("fin") or "9999"))
     limite = (hoy + dt.timedelta(days=CONFIG["dias_cierran_pronto"])).isoformat()

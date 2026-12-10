@@ -4,14 +4,16 @@
 Si el feed principal de la Plataforma está parado, lee el paquete ZIP del mes, que se actualiza a diario.
 
 Salida:
-  data/semana-AAAA-MM-DD.json  -> lo nuevo de la semana (fecha = día de la recogida)
+  data/<modo>-AAAA-MM-DD.json  -> lo recogido en esa ejecución
   data/abiertas.json           -> todo lo que sigue con plazo abierto (acumulado)
+  data/placsp_estado.json      -> hasta dónde se leyó cada feed (recogida incremental)
 
-Uso:  python recoger.py [--hoy AAAA-MM-DD] [--sin-placsp] [--sin-bdns]
+Uso:  python recoger.py [--hoy AAAA-MM-DD] [--modo todo|ayudas|licitaciones]
 Sin dependencias externas (solo biblioteca estándar).
 """
 import argparse
 import datetime as dt
+import gzip
 import io
 import json
 import re
@@ -33,19 +35,23 @@ SEG_CREADORES = "creadores"    # personas físicas sin actividad económica (pre
 
 
 # --------------------------------------------------------------------------- red
-def obtener_bytes(url, intentos=3, timeout=60):
-    """Descarga una URL y devuelve los bytes. Reintenta con espera creciente."""
+def obtener_bytes(url, intentos=3, timeout=120):
+    """Descarga una URL y devuelve los bytes (pide compresión gzip). Reintenta con espera creciente."""
     cab = {"User-Agent": f"BoletinCulturaBot/0.1 (+{CONFIG.get('contacto_bot', '')})",
-           "Accept": "application/json, application/atom+xml, application/zip, */*"}
+           "Accept": "application/json, application/atom+xml, application/zip, */*",
+           "Accept-Encoding": "gzip"}
     ultimo = None
     for i in range(intentos):
         try:
             req = urllib.request.Request(url, headers=cab)
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                return r.read()
+                datos = r.read()
+                if (r.headers.get("Content-Encoding") or "").lower() == "gzip":
+                    datos = gzip.decompress(datos)
+                return datos
         except Exception as e:  # noqa: BLE001
             ultimo = e
-            time.sleep(2 * (i + 1))
+            time.sleep(5 * (i + 1))
     raise RuntimeError(f"No se pudo descargar {url}: {ultimo}")
 
 
@@ -312,12 +318,16 @@ def _anotar(entradas, vistas, desde, hoy):
             vistas[f["id"]] = f
 
 
-def recoger_licitaciones(desde, hoy, log=print):
+def recoger_licitaciones(desde, hoy, log=print, estado=None):
+    """Lee los feeds desde la entrada más reciente hacia atrás hasta `desde`
+    o hasta lo ya leído en la ejecución anterior (estado[nombre]), lo que llegue antes."""
     cfg = CONFIG["placsp"]
     vistas = {}
+    estado = estado if estado is not None else {}
     parado = (hoy - dt.timedelta(days=3)).isoformat()
     for nombre, url in cfg["feeds"].items():
-        paginas, mas_reciente = 0, None
+        paginas, mas_reciente, t0 = 0, None, time.time()
+        tope = max(desde.isoformat(), estado.get(nombre, ""))
         while url and paginas < cfg["max_paginas"]:
             try:
                 entradas, url = parsear_feed(obtener(url))
@@ -327,11 +337,13 @@ def recoger_licitaciones(desde, hoy, log=print):
             paginas += 1
             if not entradas:
                 break
-            log(f"  PLACSP {nombre}: página {paginas}, hasta {entradas[-1]['actualizado'][:16]}")
+            log(f"  PLACSP {nombre}: página {paginas}, hasta {entradas[-1]['actualizado'][:16]}, {time.time() - t0:.0f} s")
             mas_reciente = mas_reciente or entradas[0]["actualizado"]
             _anotar(entradas, vistas, desde, hoy)
-            if entradas[-1]["actualizado"][:10] < desde.isoformat():
+            if entradas[-1]["actualizado"] <= tope:
                 break
+        if mas_reciente and paginas:
+            estado[nombre] = max(estado.get(nombre, ""), mas_reciente)
         log(f"PLACSP {nombre}: {paginas} páginas, entrada más reciente {mas_reciente}")
         plantilla = cfg.get("zip_mensual", {}).get(nombre)
         if mas_reciente and mas_reciente[:10] < parado:
@@ -373,25 +385,34 @@ def actualizar_abiertas(nuevas, hoy):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--hoy", help="fecha de referencia AAAA-MM-DD (por defecto, hoy)")
-    ap.add_argument("--sin-placsp", action="store_true")
-    ap.add_argument("--sin-bdns", action="store_true")
+    ap.add_argument("--modo", choices=["todo", "ayudas", "licitaciones"], default="todo",
+                    help="ayudas: BDNS de la última semana (rápido). licitaciones: Plataforma, "
+                         "incremental desde la última ejecución (lento, pensado para cada noche)")
     a = ap.parse_args(argv)
     hoy = dt.date.fromisoformat(a.hoy) if a.hoy else dt.date.today()
     desde = hoy - dt.timedelta(days=CONFIG["dias_ventana"])
     DATA.mkdir(exist_ok=True)
-    ayudas = [] if a.sin_bdns else recoger_ayudas(desde, hoy, hoy)
-    licit = [] if a.sin_placsp else recoger_licitaciones(desde, hoy)
-    semana = {
+    ayudas, licit = [], []
+    if a.modo in ("todo", "ayudas"):
+        ayudas = recoger_ayudas(desde, hoy, hoy)
+    if a.modo in ("todo", "licitaciones"):
+        ruta_estado = DATA / "placsp_estado.json"
+        estado = json.loads(ruta_estado.read_text(encoding="utf-8")) if ruta_estado.exists() else {}
+        # la primera vez solo se leen los últimos días: la Plataforma sirve los feeds muy despacio
+        desde_lic = desde if estado else hoy - dt.timedelta(days=CONFIG["placsp"].get("dias_primera_vez", 2))
+        licit = recoger_licitaciones(desde_lic, hoy, estado=estado)
+        ruta_estado.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
+    registro = {
         "generado": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-        "hoy": hoy.isoformat(), "desde": desde.isoformat(),
+        "modo": a.modo, "hoy": hoy.isoformat(), "desde": desde.isoformat(),
         "ayudas": ayudas, "licitaciones": licit,
     }
-    (DATA / f"semana-{hoy.isoformat()}.json").write_text(json.dumps(semana, ensure_ascii=False, indent=1), encoding="utf-8")
+    (DATA / f"{a.modo}-{hoy.isoformat()}.json").write_text(json.dumps(registro, ensure_ascii=False, indent=1), encoding="utf-8")
     abiertas = actualizar_abiertas(ayudas + licit, hoy)
-    print(f"Listo: {len(ayudas)} ayudas, {len(licit)} licitaciones nuevas; {len(abiertas)} abiertas en total.")
+    print(f"Listo ({a.modo}): {len(ayudas)} ayudas y {len(licit)} licitaciones recogidas; {len(abiertas)} abiertas en total.")
     if not ayudas and not licit:
         print("AVISO: no se recogió nada; revisa las fuentes.", file=sys.stderr)
-        return 1
+        return 1 if a.modo != "licitaciones" else 0
     return 0
 
 

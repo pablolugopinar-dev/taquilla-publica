@@ -57,6 +57,7 @@
     },
     "zip_mensual": {
       "principal": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_{AAAAMM}.zip"
-    }
+    },
+    "dias_primera_vez": 2
   }
 }

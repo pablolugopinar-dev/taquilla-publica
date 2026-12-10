@@ -95,6 +95,16 @@ def test_todo():
         assert any("paquete mensual 202612" in l for l in log), log
         assert recoger.meses_entre(dt.date(2026, 11, 28), dt.date(2026, 12, 5)) == ["202611", "202612"]
 
+        # recogida incremental: con el estado guardado, la segunda lectura se para en la primera página
+        estado = {}
+        recoger.recoger_licitaciones(HOY - dt.timedelta(days=7), HOY, log=log.append, estado=estado)
+        assert estado["principal"] == "2026-11-30T20:07:41.554+01:00", estado
+        log2 = []
+        recoger.CONFIG["placsp"]["max_paginas"] = 5
+        recoger.recoger_licitaciones(HOY - dt.timedelta(days=7), HOY, log=log2.append, estado=estado)
+        recoger.CONFIG["placsp"]["max_paginas"] = 1
+        assert any("principal: 1 páginas" in l for l in log2), log2
+
         recoger.DATA.mkdir(parents=True)
         abiertas = recoger.actualizar_abiertas(ayudas + lic, HOY)
         assert [x["id"] for x in abiertas][0] == "placsp-1"  # la que antes cierra va primero

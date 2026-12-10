@@ -1,0 +1,41 @@
+name: Licitaciones cada noche
+
+# La Plataforma de Contratación sirve sus feeds muy despacio, así que se leen cada noche
+# solo las entradas nuevas desde la última ejecución, con margen de horas.
+
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 02:30 en Madrid en invierno
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recogida
+  cancel-in-progress: false
+
+jobs:
+  licitaciones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Recoger licitaciones nuevas
+        run: python recoger.py --modo licitaciones
+
+      - name: Guardar en el repositorio
+        if: always()
+        run: |
+          git config user.name "taquilla-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "Licitaciones del $(date +%F)" || exit 0
+          git pull --rebase && git push
