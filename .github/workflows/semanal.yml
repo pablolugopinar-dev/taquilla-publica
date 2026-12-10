@@ -4,7 +4,12 @@ on:
   schedule:
     # Domingos a las 18:00 UTC (19:00 en Madrid en invierno): el borrador está listo el lunes temprano
     - cron: "0 18 * * 0"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      guardar:
+        description: "Guardar datos y borrador en el repositorio (si no, solo se muestran en el registro)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -24,19 +29,31 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Fecha de referencia
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "HOY=$(date -d tomorrow +%F)" >> "$GITHUB_ENV"   # el domingo prepara el lunes
+          else
+            echo "HOY=$(date +%F)" >> "$GITHUB_ENV"
+          fi
+
       - name: Pruebas sin red
         run: python tests/test_boletin.py
 
       - name: Recoger ayudas y licitaciones
-        run: python recoger.py --hoy "$(date -d tomorrow +%F)"
+        run: python recoger.py --hoy "$HOY"
 
       - name: Redactar borrador
-        run: python redactar.py --hoy "$(date -d tomorrow +%F)"
+        run: python redactar.py --hoy "$HOY"
+
+      - name: Mostrar borrador
+        run: cat "borradores/$HOY.md"
 
       - name: Guardar en el repositorio
+        if: github.event_name == 'schedule' || inputs.guardar
         run: |
           git config user.name "taquilla-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data borradores
-          git commit -m "Recogida para el lunes $(date -d tomorrow +%F)" || echo "Sin cambios"
+          git commit -m "Recogida para el $HOY" || echo "Sin cambios"
           git push
