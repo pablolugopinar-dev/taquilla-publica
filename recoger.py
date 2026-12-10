@@ -82,7 +82,7 @@ def bdns_busqueda(desde, hasta, finalidad=None, descripcion=None):
 
 def bdns_detalle(num):
     url = CONFIG["bdns"]["base"] + "convocatorias?" + urllib.parse.urlencode({"numConv": num, "vpd": "GE"})
-    return json.loads(obtener(url))
+    return json.loads(obtener_bytes(url, intentos=2, timeout=20).decode("utf-8", errors="replace"))
 
 
 def segmentos(det):
@@ -161,8 +161,10 @@ def recoger_ayudas(desde, hasta, hoy, log=print):
             candidatas[str(c["numeroConvocatoria"])] = c
     log(f"BDNS: {len(candidatas)} convocatorias registradas entre {desde} y {hasta}")
     descarte = re.compile("|".join(cfg["descartar_si_descripcion"]), re.I)
-    utiles, errores = [], 0
-    for num, c in candidatas.items():
+    utiles, errores, t0 = [], 0, time.time()
+    for k, (num, c) in enumerate(candidatas.items(), 1):
+        if k % 50 == 0:
+            log(f"  BDNS: {k}/{len(candidatas)} revisadas, {len(utiles)} útiles, {time.time() - t0:.0f} s")
         if descarte.search(c.get("descripcion") or ""):
             continue  # ahorra la llamada de detalle
         time.sleep(cfg["pausa_segundos"])
@@ -325,6 +327,7 @@ def recoger_licitaciones(desde, hoy, log=print):
             paginas += 1
             if not entradas:
                 break
+            log(f"  PLACSP {nombre}: página {paginas}, hasta {entradas[-1]['actualizado'][:16]}")
             mas_reciente = mas_reciente or entradas[0]["actualizado"]
             _anotar(entradas, vistas, desde, hoy)
             if entradas[-1]["actualizado"][:10] < desde.isoformat():
