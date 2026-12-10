@@ -308,8 +308,10 @@ def entradas_de_zip(url):
 
 
 def _anotar(entradas, vistas, desde, hoy):
+    """Guarda las licitaciones culturales con plazo vigente. No filtra por fecha de actualización:
+    la Plataforma a veces publica con días de retraso, y lo que cuenta es que el plazo siga abierto."""
     for ent in entradas:
-        if ent["actualizado"][:10] < desde.isoformat() or not es_cultural(ent):
+        if not es_cultural(ent):
             continue
         f = ficha_licitacion(ent)
         if f["fin"] and f["fin"] < hoy.isoformat():
@@ -319,16 +321,20 @@ def _anotar(entradas, vistas, desde, hoy):
 
 
 def recoger_licitaciones(desde, hoy, log=print, estado=None, al_pagina=None):
-    """Lee los feeds desde la entrada más reciente hacia atrás hasta `desde`
-    o hasta lo ya leído en la ejecución anterior (estado[nombre]), lo que llegue antes."""
+    """Lee cada feed desde la cabeza hacia atrás y se detiene en la primera página sin nada nuevo
+    (entradas ya vistas en ejecuciones anteriores, guardadas en estado['vistos']).
+    La primera vez lee como mucho `paginas_primera_vez` páginas por feed."""
     cfg = CONFIG["placsp"]
     vistas = {}
     estado = estado if estado is not None else {}
-    parado = (hoy - dt.timedelta(days=3)).isoformat()
+    vistos = set(estado.get("vistos", []))
+    primera_vez = not vistos
+    tope_paginas = cfg.get("paginas_primera_vez", 6) if primera_vez else cfg["max_paginas"]
+    parado = (hoy - dt.timedelta(days=cfg.get("dias_parado", 4))).isoformat()
+    nuevos_vistos = []
     for nombre, url in cfg["feeds"].items():
         paginas, mas_reciente, t0 = 0, None, time.time()
-        tope = max(desde.isoformat(), estado.get(nombre, ""))
-        while url and paginas < cfg["max_paginas"]:
+        while url and paginas < tope_paginas:
             try:
                 entradas, url = parsear_feed(obtener(url))
             except Exception as e:  # noqa: BLE001
@@ -337,16 +343,19 @@ def recoger_licitaciones(desde, hoy, log=print, estado=None, al_pagina=None):
             paginas += 1
             if not entradas:
                 break
-            log(f"  PLACSP {nombre}: página {paginas}, hasta {entradas[-1]['actualizado'][:16]}, {time.time() - t0:.0f} s")
-            mas_reciente = mas_reciente or entradas[0]["actualizado"]
+            claves = [f"{e['id_feed']}|{e['actualizado']}" for e in entradas]
+            nuevas = [c for c in claves if c not in vistos]
+            log(f"  PLACSP {nombre}: página {paginas}, de {entradas[0]['actualizado'][:16]} a "
+                f"{entradas[-1]['actualizado'][:16]}, {len(nuevas)} entradas nuevas, {time.time() - t0:.0f} s")
+            mas_reciente = max(mas_reciente or "", max(e["actualizado"] for e in entradas))
             antes = set(vistas)
             _anotar(entradas, vistas, desde, hoy)
             if al_pagina:  # guarda lo encontrado sin esperar al final (la descarga puede cortarse)
                 al_pagina([vistas[k] for k in vistas if k not in antes])
-            if entradas[-1]["actualizado"] <= tope:
+            nuevos_vistos.extend(nuevas)
+            vistos.update(nuevas)
+            if not nuevas:
                 break
-        if mas_reciente and paginas:
-            estado[nombre] = max(estado.get(nombre, ""), mas_reciente)
         log(f"PLACSP {nombre}: {paginas} páginas, entrada más reciente {mas_reciente}")
         plantilla = cfg.get("zip_mensual", {}).get(nombre)
         if mas_reciente and mas_reciente[:10] < parado:
@@ -362,6 +371,10 @@ def recoger_licitaciones(desde, hoy, log=print, estado=None, al_pagina=None):
                     _anotar(ents, vistas, desde, hoy)
                     ultima = max((x["actualizado"] for x in ents), default="")
                     log(f"  leído el paquete mensual {mes}: {len(ents)} entradas, la más reciente {ultima[:10]}")
+        if mas_reciente:
+            estado[nombre] = max(estado.get(nombre, ""), mas_reciente)
+    # se guardan las últimas 30.000 claves vistas, suficiente para varias semanas
+    estado["vistos"] = (estado.get("vistos", []) + nuevos_vistos)[-30000:]
     log(f"PLACSP: {len(vistas)} licitaciones culturales con plazo vigente")
     return list(vistas.values())
 
@@ -401,9 +414,7 @@ def main(argv=None):
     if a.modo in ("todo", "licitaciones"):
         ruta_estado = DATA / "placsp_estado.json"
         estado = json.loads(ruta_estado.read_text(encoding="utf-8")) if ruta_estado.exists() else {}
-        # la primera vez solo se leen los últimos días: la Plataforma sirve los feeds muy despacio
-        desde_lic = desde if estado else hoy - dt.timedelta(days=CONFIG["placsp"].get("dias_primera_vez", 2))
-        licit = recoger_licitaciones(desde_lic, hoy, estado=estado,
+        licit = recoger_licitaciones(desde, hoy, estado=estado,
                                      al_pagina=lambda nuevas: actualizar_abiertas(nuevas, hoy) if nuevas else None)
         ruta_estado.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
     registro = {

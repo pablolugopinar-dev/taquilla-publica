@@ -64,6 +64,7 @@ def preparar(tmp):
     recoger.obtener_bytes = falso_obtener_bytes
     recoger.CONFIG["bdns"]["pausa_segundos"] = 0
     recoger.CONFIG["placsp"]["max_paginas"] = 1
+    recoger.CONFIG["placsp"]["paginas_primera_vez"] = 1
     recoger.DATA = tmp / "data"
     redactar.DATA = tmp / "data"
     redactar.BORR = tmp / "borradores"
@@ -99,11 +100,13 @@ def test_todo():
         estado = {}
         recoger.recoger_licitaciones(HOY - dt.timedelta(days=7), HOY, log=log.append, estado=estado)
         assert estado["principal"] == "2026-11-30T20:07:41.554+01:00", estado
+        assert len(estado["vistos"]) == 6, len(estado["vistos"])  # 6 entradas del feed de prueba
         log2 = []
         recoger.CONFIG["placsp"]["max_paginas"] = 5
         recoger.recoger_licitaciones(HOY - dt.timedelta(days=7), HOY, log=log2.append, estado=estado)
         recoger.CONFIG["placsp"]["max_paginas"] = 1
         assert any("principal: 1 páginas" in l for l in log2), log2
+        assert any("0 entradas nuevas" in l for l in log2), log2
 
         recoger.DATA.mkdir(parents=True)
         abiertas = recoger.actualizar_abiertas(ayudas + lic, HOY)
