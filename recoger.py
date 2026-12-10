@@ -318,7 +318,7 @@ def _anotar(entradas, vistas, desde, hoy):
             vistas[f["id"]] = f
 
 
-def recoger_licitaciones(desde, hoy, log=print, estado=None):
+def recoger_licitaciones(desde, hoy, log=print, estado=None, al_pagina=None):
     """Lee los feeds desde la entrada más reciente hacia atrás hasta `desde`
     o hasta lo ya leído en la ejecución anterior (estado[nombre]), lo que llegue antes."""
     cfg = CONFIG["placsp"]
@@ -339,7 +339,10 @@ def recoger_licitaciones(desde, hoy, log=print, estado=None):
                 break
             log(f"  PLACSP {nombre}: página {paginas}, hasta {entradas[-1]['actualizado'][:16]}, {time.time() - t0:.0f} s")
             mas_reciente = mas_reciente or entradas[0]["actualizado"]
+            antes = set(vistas)
             _anotar(entradas, vistas, desde, hoy)
+            if al_pagina:  # guarda lo encontrado sin esperar al final (la descarga puede cortarse)
+                al_pagina([vistas[k] for k in vistas if k not in antes])
             if entradas[-1]["actualizado"] <= tope:
                 break
         if mas_reciente and paginas:
@@ -400,7 +403,8 @@ def main(argv=None):
         estado = json.loads(ruta_estado.read_text(encoding="utf-8")) if ruta_estado.exists() else {}
         # la primera vez solo se leen los últimos días: la Plataforma sirve los feeds muy despacio
         desde_lic = desde if estado else hoy - dt.timedelta(days=CONFIG["placsp"].get("dias_primera_vez", 2))
-        licit = recoger_licitaciones(desde_lic, hoy, estado=estado)
+        licit = recoger_licitaciones(desde_lic, hoy, estado=estado,
+                                     al_pagina=lambda nuevas: actualizar_abiertas(nuevas, hoy) if nuevas else None)
         ruta_estado.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
     registro = {
         "generado": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),

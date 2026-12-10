@@ -29,6 +29,7 @@ jobs:
           python-version: "3.12"
 
       - name: Recoger licitaciones nuevas
+        timeout-minutes: 300
         run: python recoger.py --modo licitaciones
 
       - name: Guardar en el repositorio
