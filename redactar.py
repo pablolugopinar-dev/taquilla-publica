@@ -151,7 +151,7 @@ def construir(hoy):
         cifras.append(f"**{len(pronto)} plazos que cierran** en dos semanas")
     md.append("Esta semana: " + (", ".join(cifras[:-1]) + " y " + cifras[-1] if len(cifras) > 1 else cifras[0]) + ".")
     md.append("")
-    md.append("<!-- ENTRADILLA: 2-3 frases con lo más destacado (la escribe Claude y la revisa Pablo) -->")
+    md.append("<!-- ENTRADILLA: 2-3 frases con lo más destacado (la escribe Claude y la revisa el editor) -->")
     md.append("")
 
     usadas = set()

@@ -9,7 +9,7 @@ Este repositorio hace el trabajo mecánico con dos flujos de GitHub Actions:
 
 `data/abiertas.json` acumula todo lo que sigue en plazo; `data/placsp_estado.json` guarda hasta dónde se leyó cada feed.
 
-Después, una tarea programada de Claude repasa el borrador, escribe la entradilla y avisa a Pablo, que lo revisa y lo publica en beehiiv.
+Después, una tarea programada de Claude repasa el borrador, escribe la entradilla y avisa al editor, que lo revisa y lo publica en beehiiv.
 
 ## Ejecutar a mano
 
