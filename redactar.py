@@ -45,7 +45,8 @@ def nombre_propio(s):
     if m:  # nombres oficiales con el artículo al final
         cuerpo, art = m.groups()
         i = cuerpo.find(" DE ")
-        s = f"{cuerpo[:i]} DE §{art} {cuerpo[i + 4:]}" if i > 0 else f"§{art} {cuerpo}"
+        entidad = re.match(r"^(AYUNTAMIENTO|AJUNTAMENT|CONCELLO|DIPUTACI|CABILDO|CONSELL|COMARCA|MANCOMUNIDAD|DISTRITO|JUNTA)", cuerpo)
+        s = f"{cuerpo[:i]} DE §{art} {cuerpo[i + 4:]}" if (entidad and i > 0) else f"§{art} {cuerpo}"
 
     def palabra(w, primera):
         if w.startswith("§"):
