@@ -1,63 +1,22 @@
 [
  {
   "tipo": "licitacion",
-  "id": "placsp-20836890",
-  "titulo": "Gestión y dinamización turística del Castillo de Santa Bárbara de la ciudad de Alicante",
-  "organo": "Presidencia del Patronato Municipal de Turismo y Playas de Alicante",
+  "id": "placsp-21017492",
+  "titulo": "Contratación de Servicio de Equipo Técnico de Sonido, Vídeo e Iluminación, así como la Coordinación y Asistencia Técnica para todas las Actuaciones Musicales y Espectáculos a celebrar durante el 2027 y 2028.",
+  "organo": "Alcaldía del Ayuntamiento de Castilleja de la Cuesta",
   "ambito": "",
-  "nuts": "ES",
-  "importe": 2915189.97,
+  "nuts": "ES618",
+  "importe": 80000.0,
   "cpvs": [
    "79952100"
   ],
-  "expediente": "3-TUR-26",
-  "fin": "2026-12-11",
-  "plazo": "11/12/2026 15:02",
-  "actualizado": "2026-12-09T09:12:34.790+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=k8djElIxDjI4NavIWzMcHA%3D%3D",
+  "expediente": "P4102900J-2026/000120-PEAS",
+  "fin": "2026-12-12",
+  "plazo": "12/12/2026 23:59",
+  "actualizado": "2026-12-11T14:26:00.317+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UxPNtqPltnKExvMJXBMHHQ%3D%3D",
   "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-11"
- },
- {
-  "tipo": "licitacion",
-  "id": "placsp-21008769",
-  "titulo": "Servicio de arrendamiento e instalación de mobiliario y equipos de megafonía necesarios para la celebración de actos institucionales que se organicen por la Subdirección General de Seguridad de la Agencia Valenciana de Seguridad y Respuesta a las Emergencias",
-  "organo": "Dirección de la Agencia Valenciana de Seguridad y Respuestas a las Emergencias",
-  "ambito": "Comunitat Valenciana",
-  "nuts": "ES52",
-  "importe": 30680.0,
-  "cpvs": [
-   "79952000"
-  ],
-  "expediente": "CNMY26/SSG/19",
-  "fin": "2026-12-11",
-  "plazo": "11/12/2026 23:59",
-  "actualizado": "2026-12-09T09:39:00.361+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=moJQevPgN0WcTfjQf3USOg%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-11"
- },
- {
-  "tipo": "licitacion",
-  "id": "placsp-21009510",
-  "titulo": "contratación del servicio de organización de talleres educativos de sensibilización científico-ambiental para la celebración de Alicante Puerto de Salida de la Vuelta al Mundo a Vela 2027. The Ocean Race",
-  "organo": "Dirección General de la Sociedad de Proyectos para la Transformación Digital, SAU",
-  "ambito": "Alicante/Alacant",
-  "nuts": "ES521",
-  "importe": 59500.0,
-  "cpvs": [
-   "92000000",
-   "80000000",
-   "79952000",
-   "79950000"
-  ],
-  "expediente": "CMAYOR/2026/SPTD0/0045",
-  "fin": "2026-12-11",
-  "plazo": "11/12/2026 14:00",
-  "actualizado": "2026-12-09T15:04:42.354+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fl8S%2FdQ6X21eKgd8LfVV9g%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-11"
+  "vista_por_primera_vez": "2026-12-12"
  },
  {
   "tipo": "licitacion",
@@ -80,6 +39,25 @@
  },
  {
   "tipo": "licitacion",
+  "id": "placsp-21007916",
+  "titulo": "Servicio de atención, acogida y dinamización del espacio de familyteca",
+  "organo": "Junta de Gobierno Local del Ayuntamiento de Tres Cantos",
+  "ambito": "",
+  "nuts": "ES300",
+  "importe": 106204.0,
+  "cpvs": [
+   "92331210"
+  ],
+  "expediente": "2026/40/con",
+  "fin": "2026-12-14",
+  "plazo": "14/12/2026 18:00",
+  "actualizado": "2026-12-11T08:40:49.622+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=x3Dq5AgxXmH%2B3JAijKO%2Bkg%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
+ },
+ {
+  "tipo": "licitacion",
   "id": "placsp-21017435",
   "titulo": "Adquisición de la obra de arte \"Alma\" de Bosska para su instalación en la rotonda de la calle Camelia",
   "organo": "Concejalía de Hacienda del Ayuntamiento de Benalmádena",
@@ -92,10 +70,29 @@
   "expediente": "2026/62804Y",
   "fin": "2026-12-14",
   "plazo": "14/12/2026 23:59",
-  "actualizado": "2026-12-09T11:07:13.168+01:00",
+  "actualizado": "2026-12-11T08:41:08.119+01:00",
   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=VQJByAopwfI%2FbjW6njtWLw%3D%3D",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-11"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21017743",
+  "titulo": "El objeto de este contrato es la prestación de los servicios de actividades infantiles en la Ciudad de Astorga durante Navidad 2027 (Primera semana de enero), Carnaval 2027, Verano 2027, y fechas similares en 2028",
+  "organo": "Alcaldía del Ayuntamiento de Astorga",
+  "ambito": "León",
+  "nuts": "ES413",
+  "importe": 58640.0,
+  "cpvs": [
+   "92331210"
+  ],
+  "expediente": "2084",
+  "fin": "2026-12-14",
+  "plazo": "14/12/2026 23:59",
+  "actualizado": "2026-12-11T11:49:06.749+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yY420rvK%2Flp%2BF6L2uCfUWg%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
  },
  {
   "tipo": "licitacion",
@@ -177,6 +174,27 @@
  },
  {
   "tipo": "licitacion",
+  "id": "placsp-21098257",
+  "titulo": "Contrato privado entre la FMC y RODRIGO GÓMEZ PÉREZ para la coproducción y exhibición del espectáculo \"Las cartas boca abajo\" programado los días 26, 27 y 28 de febrero de 2027 en la Sala Delibes del Teatro Calderón.",
+  "organo": "Presidencia de la Fundación Municipal de Cultura",
+  "ambito": "Valladolid",
+  "nuts": "ES418",
+  "importe": 15454.56,
+  "cpvs": [
+   "92310000",
+   "92312110",
+   "92312240"
+  ],
+  "expediente": "870/2026",
+  "fin": "2026-12-14",
+  "plazo": "14/12/2026 08:00",
+  "actualizado": "2026-12-11T10:48:51.825+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wUzjmYReXj%2FzAq95uGTrDQ%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
+ },
+ {
+  "tipo": "licitacion",
   "id": "placsp-21017434",
   "titulo": "Servicio de desarrollo de programa de actividades deportivas en el gimnasio municipal de Firgas.",
   "organo": "Alcaldía del Ayuntamiento de la Villa de Firgas",
@@ -241,6 +259,27 @@
  },
  {
   "tipo": "licitacion",
+  "id": "placsp-21097778",
+  "titulo": "Contrato privado entre la FMC y REMUE MENAGE para llevar a cabo el espectáculo itinerante \"El baile\" en la Cabalgata de Reyes del 5 de enero de 2027.",
+  "organo": "Presidencia de la Fundación Municipal de Cultura",
+  "ambito": "Valladolid",
+  "nuts": "ES418",
+  "importe": 18881.56,
+  "cpvs": [
+   "92310000",
+   "92312240",
+   "79952100"
+  ],
+  "expediente": "874/2026",
+  "fin": "2026-12-15",
+  "plazo": "15/12/2026 08:00",
+  "actualizado": "2026-12-11T15:01:57.383+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wvin0Z%2BH1nGFlFRHfEzEaw%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
+ },
+ {
+  "tipo": "licitacion",
   "id": "placsp-20975882",
   "titulo": "Concesión organización Feria Taurina San Blas 2027 y 2028",
   "organo": "Junta de Gobierno Local del Ayuntamiento de Valdemorillo",
@@ -276,6 +315,27 @@
   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AzgYXGoAzHnI8aL3PRS10Q%3D%3D",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-11"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21098038",
+  "titulo": "Contrato privado entre la FMC y CIRCE PRODUCCIONES TEATRALES S.L. para la coproducción y exhibición del espectáculo \"Otelo\" programado los días 5, 6 y 7 de febrero de 2027 en la Sala Principal del Teatro Calderón.",
+  "organo": "Presidencia de la Fundación Municipal de Cultura",
+  "ambito": "Valladolid",
+  "nuts": "ES418",
+  "importe": 49586.78,
+  "cpvs": [
+   "92310000",
+   "92312240",
+   "92312110"
+  ],
+  "expediente": "847/2026",
+  "fin": "2026-12-16",
+  "plazo": "16/12/2026 12:00",
+  "actualizado": "2026-12-11T12:42:57.340+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BAPbeK%2BgDheqb7rCcv76BA%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
  },
  {
   "tipo": "licitacion",
@@ -471,7 +531,7 @@
   "expediente": "2026000119/SERV/GCT",
   "fin": "2026-12-19",
   "plazo": "19/12/2026 23:59",
-  "actualizado": "2026-12-04T10:07:54.975+01:00",
+  "actualizado": "2026-12-11T12:07:41.815+01:00",
   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BWER8Z92i0fL1rX3q%2FMAPA%3D%3D",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-10"
@@ -946,6 +1006,30 @@
  },
  {
   "tipo": "licitacion",
+  "id": "placsp-21026885",
+  "titulo": "Ejecución del proyecto dènou Alcoi. Fàbrica de Disseny Setmana del disseny i la innovació d'Alcoi, que incluye en su programa charlas, exposiciones, talleres y presentaciones.",
+  "organo": "Junta de Gobierno del Ayuntamiento de Alcoy",
+  "ambito": "Alicante/Alacant",
+  "nuts": "ES521",
+  "importe": 20000.0,
+  "cpvs": [
+   "79340000",
+   "92111200",
+   "79961000",
+   "79341400",
+   "79931000",
+   "79960000"
+  ],
+  "expediente": "C.1685",
+  "fin": "2026-12-23",
+  "plazo": "23/12/2026 12:00",
+  "actualizado": "2026-12-11T10:35:59.484+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tmadoaIui52AAM7L03kM8A%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
+ },
+ {
+  "tipo": "licitacion",
   "id": "placsp-21088453",
   "titulo": "Servicios y suministros para la celebración de la Cabalgata de Reyes Magos 2027 del municipio de La Guancha.",
   "organo": "Alcaldía del Ayuntamiento de La Guancha",
@@ -1342,7 +1426,7 @@
   "expediente": "CMAYOR/2026/39Y25/0113",
   "fin": "2026-12-28",
   "plazo": "28/12/2026 23:59",
-  "actualizado": "2026-12-09T13:37:26.815+01:00",
+  "actualizado": "2026-12-11T08:54:50.805+01:00",
   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bNjL%2FmOlDiAIYE3ZiZ%2BxmQ%3D%3D",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-11"
@@ -1365,6 +1449,150 @@
   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fMRqdqR7DvI7%2B9FIQYNjeQ%3D%3D",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-11"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21097753",
+  "titulo": "Contratación de un servicio de asistencia técnica para el desarrollo de eventos en el Auditorio, Ágora y demás salas destinadas a la celebración de eventos del edificio situado en Avenida de Manoteras, n.º 28, Madrid, sede de ICEX España Exportación e Inversiones, E.P.E.",
+  "organo": "Consejo de Administración de ICEX España Exportación e Inversiones, E.P.E.",
+  "ambito": "Madrid",
+  "nuts": "ES300",
+  "importe": 273150.0,
+  "cpvs": [
+   "79952000"
+  ],
+  "expediente": "210/2026",
+  "fin": "2026-12-28",
+  "plazo": "28/12/2026 14:00",
+  "actualizado": "2026-12-11T16:42:52.720+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IPVo0UoMouB4zIRvjBVCSw%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21097805",
+  "titulo": "Suministro en modalidad de arrendamiento, transporte e instalación de las infraestructuras necesarias para la Feria del Libro y el suministro de las bolsas promocionales.",
+  "organo": "Junta de Gobierno del Ayuntamiento de Pozuelo de Alarcón",
+  "ambito": "Madrid",
+  "nuts": "ES300",
+  "importe": 34428.0,
+  "cpvs": [
+   "39154100",
+   "18936000",
+   "92370000",
+   "39100000",
+   "45223800"
+  ],
+  "expediente": "2026/PA/056",
+  "fin": "2026-12-28",
+  "plazo": "28/12/2026 23:59",
+  "actualizado": "2026-12-11T14:32:05.090+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=V30Gvn%2Bi%2FD2FQ%2FlhRK79lA%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21097888",
+  "titulo": "Servicio de Sonorización, Iluminación, Equipo Complementario, Asistencia Técnica y Producción, para la programación de la Concejalía de Cultura.",
+  "organo": "Junta de Gobierno Local del Ayuntamiento de Cartagena",
+  "ambito": "Murcia",
+  "nuts": "ES620",
+  "importe": 150000.0,
+  "cpvs": [
+   "71318100",
+   "71356200",
+   "32342410",
+   "92370000"
+  ],
+  "expediente": "SE2026/64",
+  "fin": "2026-12-28",
+  "plazo": "28/12/2026 23:59",
+  "actualizado": "2026-12-11T13:40:57.046+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kwatAOSYNeA36J9Lctlsuw%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21097998",
+  "titulo": "contratación anticipada, por lotes, del servicio de impartición de talleres de intervención grupal del Área de Bienestar Social, Igualdad y Familia de la Diputación Provincial de Almería",
+  "organo": "Junta de Gobierno de la Diputación Provincial de Almería",
+  "ambito": "Almería",
+  "nuts": "ES611",
+  "importe": 96784.59,
+  "cpvs": [
+   "85300000",
+   "92000000"
+  ],
+  "expediente": "2026/D22200/006-302/00012",
+  "fin": "2026-12-28",
+  "plazo": "28/12/2026 23:59",
+  "actualizado": "2026-12-11T12:59:56.453+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GxNKrvq0KkOOUi78BmzhOQ%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21098247",
+  "titulo": "Contrato de servicios para la intermediación y compra de espacios en soportes publicitarios, así como toma presencial de recursos fotográficos y audiovisuales para las acciones de comunicación de la concejalía de turismo del ayuntamiento de pájara en la feria internacional de turismo madrid (fitur) y madrid fusión 2027",
+  "organo": "Alcaldía del Ayuntamiento de Pájara",
+  "ambito": "Fuerteventura",
+  "nuts": "ES704",
+  "importe": 42059.57,
+  "cpvs": [
+   "79341000",
+   "92100000",
+   "79961000",
+   "79341200"
+  ],
+  "expediente": "30/2026SER",
+  "fin": "2026-12-28",
+  "plazo": "28/12/2026 14:00",
+  "actualizado": "2026-12-11T10:52:30.845+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BJUta9fCUZDL1rX3q%2FMAPA%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21098296",
+  "titulo": "Organización de la gala del concurso cerámico de regeneración urbana CRU en la provincia de Castellón.",
+  "organo": "Presidencia de la Diputación Provincial de Castellón",
+  "ambito": "Castellón/Castelló",
+  "nuts": "ES522",
+  "importe": 41322.31,
+  "cpvs": [
+   "79952000"
+  ],
+  "expediente": "7933/2026",
+  "fin": "2026-12-28",
+  "plazo": "28/12/2026 13:00",
+  "actualizado": "2026-12-11T10:28:51.885+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vooGdK3j9rw36J9Lctlsuw%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21098370",
+  "titulo": "servicio pirotecnia durante las fiestas del municipio",
+  "organo": "Alcaldía del Ayuntamiento de Corral de Almaguer",
+  "ambito": "Toledo",
+  "nuts": "ES425",
+  "importe": 27000.0,
+  "cpvs": [
+   "92360000"
+  ],
+  "expediente": "1773/2026",
+  "fin": "2026-12-28",
+  "plazo": "28/12/2026 23:59",
+  "actualizado": "2026-12-11T09:58:20.332+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RByOmxJqQ9ZVq4S9zvaQpQ%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
  },
  {
   "tipo": "licitacion",
@@ -1422,6 +1650,25 @@
   "enlace": "https://contractaciopublica.cat/es/detall-publicacio/b20b4d11-e2a9-408e-8018-d7f9e080ef1d/300955184",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-10"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21097821",
+  "titulo": "Servicio del montaje, mantenimiento y desmontaje museográfico de la exposición temporal \"Marlene Dumas\"",
+  "organo": "Dirección del Museo Nacional Centro de Arte Reina Sofía",
+  "ambito": "Madrid",
+  "nuts": "ES300",
+  "importe": 99173.56,
+  "cpvs": [
+   "79956000"
+  ],
+  "expediente": "202600000404",
+  "fin": "2026-12-30",
+  "plazo": "30/12/2026 23:59",
+  "actualizado": "2026-12-11T14:18:58.591+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iMQYYtoiBO0eIBJRHQiPkQ%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
  },
  {
   "tipo": "licitacion",
@@ -1545,6 +1792,45 @@
  },
  {
   "tipo": "licitacion",
+  "id": "placsp-21097751",
+  "titulo": "Servicio de gestión integral, organización, contratación, coordinación y realización de las actuaciones musicales correspondientes a las fiestas locales y patronales de Navaleno durante el ejercicio 2027, comprendiendo las festividades del Niño Jesús, Carnaval, San Roque, San Esteban y Nochevieja, de conformidad con los pliegos reguladores del contrato.",
+  "organo": "Alcaldía del Ayuntamiento de Navaleno",
+  "ambito": "Soria",
+  "nuts": "ES417",
+  "importe": 41322.31,
+  "cpvs": [
+   "79952100",
+   "92312100"
+  ],
+  "expediente": "203/2026",
+  "fin": "2027-01-07",
+  "plazo": "07/01/2027 23:59",
+  "actualizado": "2026-12-11T16:54:40.424+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BzkGrt7weuw7u6%2B%2FR7DUoA%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21098397",
+  "titulo": "Explotación en régimen de concesión del bien de titularidad municipal denominado el Poblado Cántabro, en el término municipal de Cabezón de Sal",
+  "organo": "Alcaldía del Ayuntamiento de Cabezón de la Sal",
+  "ambito": "Cantabria",
+  "nuts": "ES130",
+  "importe": 531997.2,
+  "cpvs": [
+   "92000000"
+  ],
+  "expediente": "2026_1582",
+  "fin": "2027-01-07",
+  "plazo": "07/01/2027 08:00",
+  "actualizado": "2026-12-11T09:46:57.883+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oDGwY%2FcvOGx%2FP7lJ7Fu0SA%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
+ },
+ {
+  "tipo": "licitacion",
   "id": "placsp-21055465",
   "titulo": "Servei de conservació preventiva i restauració del fons patrimonial del CMCNB",
   "organo": "Consorci del Museu de Ciències Naturals de Barcelona",
@@ -1597,7 +1883,7 @@
   "expediente": "2026-00342",
   "fin": "2027-01-11",
   "plazo": "11/01/2027 12:00",
-  "actualizado": "2026-12-10T10:24:22.200+01:00",
+  "actualizado": "2026-12-11T14:36:24.723+01:00",
   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UzVYcrfrRHTL1rX3q%2FMAPA%3D%3D",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-11"
@@ -1640,6 +1926,37 @@
   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GdIHnUTRGQh%2FP7lJ7Fu0SA%3D%3D",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-10"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21098387",
+  "titulo": "Servicio de iluminación, sonido, audiovisuales, infraestructuras, instalaciones eléctricas y producción de eventos de las actividades programadas por el Ayuntamiento de Tías (5 lotes).",
+  "organo": "Pleno del Ayuntamiento de Tías",
+  "ambito": "Lanzarote",
+  "nuts": "ES708",
+  "importe": 2470000.0,
+  "cpvs": [
+   "92000000",
+   "45310000",
+   "79952000",
+   "51314000",
+   "71314100",
+   "32321200",
+   "71318100",
+   "39522530",
+   "44212320",
+   "51110000",
+   "51313000",
+   "45223800",
+   "31527260"
+  ],
+  "expediente": "2026/00009650A",
+  "fin": "2027-01-11",
+  "plazo": "11/01/2027 23:59",
+  "actualizado": "2026-12-11T09:52:58.888+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pROV3V6hnmGFQ%2FlhRK79lA%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
  },
  {
   "tipo": "licitacion",
@@ -1716,6 +2033,27 @@
   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=VDLpcXRwx8vVGIpKDxgsAQ%3D%3D",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-10"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-18956243",
+  "titulo": "Contratación por lotes, de los servicios de dinamización, animación científica y teatralizaciones en la Ciudad de las Artes y de las Ciencias SAU, de acuerdo con sus necesidades.",
+  "organo": "Dirección General de la Ciudad de las Artes y de las Ciencias S.A.",
+  "ambito": "Valencia/València",
+  "nuts": "ES523",
+  "importe": 2671200.16,
+  "cpvs": [
+   "92000000",
+   "92312000",
+   "92500000"
+  ],
+  "expediente": "0014-26",
+  "fin": "2027-01-19",
+  "plazo": "19/01/2027 14:00",
+  "actualizado": "2026-12-11T16:18:23.081+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5ETsScW5uxcS7pcxhTeWOg%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-12"
  },
  {
   "tipo": "licitacion",
