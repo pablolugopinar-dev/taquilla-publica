@@ -1,25 +1,6 @@
 [
  {
   "tipo": "licitacion",
-  "id": "placsp-21017492",
-  "titulo": "Contratación de Servicio de Equipo Técnico de Sonido, Vídeo e Iluminación, así como la Coordinación y Asistencia Técnica para todas las Actuaciones Musicales y Espectáculos a celebrar durante el 2027 y 2028.",
-  "organo": "Alcaldía del Ayuntamiento de Castilleja de la Cuesta",
-  "ambito": "",
-  "nuts": "ES618",
-  "importe": 80000.0,
-  "cpvs": [
-   "79952100"
-  ],
-  "expediente": "P4102900J-2026/000120-PEAS",
-  "fin": "2026-12-12",
-  "plazo": "12/12/2026 23:59",
-  "actualizado": "2026-12-11T14:26:00.317+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UxPNtqPltnKExvMJXBMHHQ%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-12"
- },
- {
-  "tipo": "licitacion",
   "id": "placsp-20934789",
   "titulo": "Concesión de servicios para la explotación del servicio de tienda-librería del Cine Doré de la Filmoteca Española",
   "organo": "Dirección General del Instituto de Cinematografía y de las Artes Audiovisuales",
@@ -941,7 +922,7 @@
   "expediente": "PCO001202600944",
   "fin": "2026-12-22",
   "plazo": "22/12/2026 23:59",
-  "actualizado": "2026-12-10T16:30:07.802+01:00",
+  "actualizado": "2026-12-12T19:02:46.571+01:00",
   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1jzGDBoOjECqb7rCcv76BA%3D%3D",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-10"
@@ -1593,6 +1574,47 @@
   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RByOmxJqQ9ZVq4S9zvaQpQ%3D%3D",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-12"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21105478",
+  "titulo": "Servicio de organización, gestión y producción de la Cabalgata de Reyes Magos de Caleta de Fuste y Antigua 2027",
+  "organo": "Alcaldía del Ayuntamiento de Antigua",
+  "ambito": "Fuerteventura",
+  "nuts": "ES704",
+  "importe": 93279.53,
+  "cpvs": [
+   "79954000"
+  ],
+  "expediente": "7706/2026",
+  "fin": "2026-12-28",
+  "plazo": "28/12/2026 23:59",
+  "actualizado": "2026-12-12T19:59:14.309+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1gjSWo3GZDleKgd8LfVV9g%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-13"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21105502",
+  "titulo": "Prestación del servicio integral de montaje, instalación, mantenimiento y desmontaje de las infraestructuras necesarias para la celebración de los eventos festivos organizados por la Delegación de Fiestas del Ayuntamiento de Chipiona.",
+  "organo": "Alcaldía del Ayuntamiento de Chipiona",
+  "ambito": "Cádiz",
+  "nuts": "ES612",
+  "importe": 16529.0,
+  "cpvs": [
+   "79952000",
+   "45223800",
+   "45421144",
+   "45223100"
+  ],
+  "expediente": "04-26 PAS Serv Montaje Infraestr Eventos Festivos",
+  "fin": "2026-12-28",
+  "plazo": "28/12/2026 23:59",
+  "actualizado": "2026-12-12T09:31:53.905+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7VBfnlNqxxU7u6%2B%2FR7DUoA%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-13"
  },
  {
   "tipo": "licitacion",
