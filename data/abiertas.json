@@ -1642,6 +1642,28 @@
   "vista_por_primera_vez": "2026-12-13"
  },
  {
+  "tipo": "licitacion",
+  "id": "placsp-21107230",
+  "titulo": "Construcción, montaje y desmontaje de carpas, stands modulares y otros equipamientos complementarios para la XXII Feria Internacional de Turismo Ornitológico, FIO 2027.",
+  "organo": "Administrador Unico de FEVAL Gestión de Sevicios S.L.U.",
+  "ambito": "Badajoz",
+  "nuts": "ES431",
+  "importe": 270000.0,
+  "cpvs": [
+   "51000000",
+   "79956000",
+   "45223800",
+   "44212320"
+  ],
+  "expediente": "PO06360",
+  "fin": "2026-12-28",
+  "plazo": "28/12/2026 23:59",
+  "actualizado": "2026-12-13T19:58:49.911+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yBvj8NNcTPWsNfRW6APEDw%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-14"
+ },
+ {
   "tipo": "ayuda",
   "id": "bdns-947169",
   "num": "947169",
@@ -2190,6 +2212,27 @@
   "vista_por_primera_vez": "2026-12-10"
  },
  {
+  "tipo": "licitacion",
+  "id": "placsp-21107239",
+  "titulo": "Contratación de los servicios para la elaboración del programa y los servicios educativos del Espai Eureka del Banco de España en Barcelona",
+  "organo": "Banco de España",
+  "ambito": "Madrid",
+  "nuts": "ES300",
+  "importe": 746531.08,
+  "cpvs": [
+   "92521000",
+   "80500000",
+   "92521100"
+  ],
+  "expediente": "LIC-12557",
+  "fin": "2027-01-12",
+  "plazo": "12/01/2027 14:00",
+  "actualizado": "2026-12-13T16:56:30.662+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WJ0YqKWFfw%2FE6P%2FuLemXRw%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-14"
+ },
+ {
   "tipo": "ayuda",
   "id": "bdns-947675",
   "num": "947675",
@@ -2212,6 +2255,25 @@
   "sede": null,
   "bases": "www.talavera.es",
   "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-14"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21107270",
+  "titulo": "Servicio de producción ejecutiva, técnica y logística del Festival La Mar de Músicas.",
+  "organo": "Junta de Gobierno Local del Ayuntamiento de Cartagena",
+  "ambito": "Murcia",
+  "nuts": "ES620",
+  "importe": 325000.0,
+  "cpvs": [
+   "79953000"
+  ],
+  "expediente": "SE2026/66",
+  "fin": "2027-01-15",
+  "plazo": "15/01/2027 23:59",
+  "actualizado": "2026-12-13T14:59:19.760+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nIO3hYXNexrECtSnloz%2BZQ%3D%3D",
+  "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-14"
  },
  {
