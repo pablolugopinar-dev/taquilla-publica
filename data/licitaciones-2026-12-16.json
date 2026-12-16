@@ -1,0 +1,50 @@
+{
+ "generado": "2026-12-16T02:15:51+00:00",
+ "modo": "licitaciones",
+ "hoy": "2026-12-16",
+ "desde": "2026-12-09",
+ "ayudas": [],
+ "licitaciones": [
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21097753",
+   "titulo": "Contratación de un servicio de asistencia técnica para el desarrollo de eventos en el Auditorio, Ágora y demás salas destinadas a la celebración de eventos del edificio situado en Avenida de Manoteras, n.º 28, Madrid, sede de ICEX España Exportación e Inversiones, E.P.E.",
+   "organo": "Consejo de Administración de ICEX España Exportación e Inversiones, E.P.E.",
+   "ambito": "Madrid",
+   "nuts": "ES300",
+   "importe": 273150.0,
+   "cpvs": [
+    "79952000"
+   ],
+   "expediente": "210/2026",
+   "fin": "2026-12-28",
+   "plazo": "28/12/2026 14:00",
+   "actualizado": "2026-12-14T16:57:11.946+01:00",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IPVo0UoMouB4zIRvjBVCSw%3D%3D",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2026-12-12"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21110945",
+   "titulo": "Servicio de organización y programación de la Cabalgata de Reyes Magos 2027",
+   "organo": "Alcaldía del Ayuntamiento de Teguise",
+   "ambito": "Lanzarote",
+   "nuts": "ES708",
+   "importe": 94342.5,
+   "cpvs": [
+    "79952000",
+    "79340000",
+    "22462000",
+    "79954000"
+   ],
+   "expediente": "2026/8175",
+   "fin": "2026-12-29",
+   "plazo": "29/12/2026 23:59",
+   "actualizado": "2026-12-14T16:20:09.620+01:00",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4XgjPd0bPqxPpzdqOdhuWg%3D%3D",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2026-12-15"
+  }
+ ]
+}
