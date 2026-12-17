@@ -1,65 +1,6 @@
 [
  {
   "tipo": "licitacion",
-  "id": "placsp-20975882",
-  "titulo": "Concesión organización Feria Taurina San Blas 2027 y 2028",
-  "organo": "Junta de Gobierno Local del Ayuntamiento de Valdemorillo",
-  "ambito": "Madrid",
-  "nuts": "ES300",
-  "importe": 385409.62,
-  "cpvs": [
-   "79952100"
-  ],
-  "expediente": "5556/2026",
-  "fin": "2026-12-16",
-  "plazo": "16/12/2026 10:00",
-  "actualizado": "2026-12-09T11:43:48.788+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1QqG53%2FWfa3gL1BHd3qjQA%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-11"
- },
- {
-  "tipo": "licitacion",
-  "id": "placsp-21088076",
-  "titulo": "Jornadas Freestyle Master Series España FMS 2027 (Hip Hop Street Vicar 2027)",
-  "organo": "JUNTA DE GOBIERNO LOCAL AYUNTAMIENTO DE VÍCAR",
-  "ambito": "Almería",
-  "nuts": "ES611",
-  "importe": 30589.0,
-  "cpvs": [
-   "92312000"
-  ],
-  "expediente": "12432/2026",
-  "fin": "2026-12-16",
-  "plazo": "16/12/2026 23:59",
-  "actualizado": "2026-12-10T11:13:05.527+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AzgYXGoAzHnI8aL3PRS10Q%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-11"
- },
- {
-  "tipo": "licitacion",
-  "id": "placsp-21098038",
-  "titulo": "Contrato privado entre la FMC y CIRCE PRODUCCIONES TEATRALES S.L. para la coproducción y exhibición del espectáculo \"Otelo\" programado los días 5, 6 y 7 de febrero de 2027 en la Sala Principal del Teatro Calderón.",
-  "organo": "Presidencia de la Fundación Municipal de Cultura",
-  "ambito": "Valladolid",
-  "nuts": "ES418",
-  "importe": 49586.78,
-  "cpvs": [
-   "92310000",
-   "92312240",
-   "92312110"
-  ],
-  "expediente": "847/2026",
-  "fin": "2026-12-16",
-  "plazo": "16/12/2026 12:00",
-  "actualizado": "2026-12-11T12:42:57.340+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BAPbeK%2BgDheqb7rCcv76BA%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-12"
- },
- {
-  "tipo": "licitacion",
   "id": "placsp-21038352",
   "titulo": "L'objecte d'aquest contracte és l'execució i prestació dels serveis d'obertura i d'atenció al públic, que inclouen els serveis d'informació dels espais expositius, la gestió de les reserves d'activitats, l'execució de les activitats educatives i visites guiades, el taquillatge i la venda de publicacions i altres articles, d'acord amb els horaris i programes que s'especifiquen als plecs de prescripcions tècniques, al Museu del Ciment de Castellar de n'Hug .",
   "organo": "Agència Catalana del Patrimoni Cultural",
