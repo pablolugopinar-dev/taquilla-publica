@@ -1,44 +1,6 @@
 [
  {
   "tipo": "licitacion",
-  "id": "placsp-21038352",
-  "titulo": "L'objecte d'aquest contracte és l'execució i prestació dels serveis d'obertura i d'atenció al públic, que inclouen els serveis d'informació dels espais expositius, la gestió de les reserves d'activitats, l'execució de les activitats educatives i visites guiades, el taquillatge i la venda de publicacions i altres articles, d'acord amb els horaris i programes que s'especifiquen als plecs de prescripcions tècniques, al Museu del Ciment de Castellar de n'Hug .",
-  "organo": "Agència Catalana del Patrimoni Cultural",
-  "ambito": "Cataluña",
-  "nuts": "ES51",
-  "importe": 43999.56,
-  "cpvs": [
-   "92500000"
-  ],
-  "expediente": "ACPC-2027-7",
-  "fin": "2026-12-17",
-  "plazo": "17/12/2026 14:00",
-  "actualizado": "2026-12-01T16:05:55.796+01:00",
-  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/7c4d4955-299d-4cd1-aceb-9985763bf651/300953315",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-10"
- },
- {
-  "tipo": "licitacion",
-  "id": "placsp-21048330",
-  "titulo": "Aurrera beti! Euskara kirolean, acompañamiento para fomentar la presencia y el uso del euskera” en las agrupaciones deportivas de Berriozar.",
-  "organo": "JUNTA DE GOBIERNO LOCAL",
-  "ambito": "Navarra",
-  "nuts": "ES220",
-  "importe": 5800.0,
-  "cpvs": [
-   "92000000"
-  ],
-  "expediente": "3217_48495E",
-  "fin": "2026-12-17",
-  "plazo": "17/12/2026 23:59",
-  "actualizado": "2026-12-02T11:00:19.522+01:00",
-  "enlace": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261202100727FACD4FBF",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-10"
- },
- {
-  "tipo": "licitacion",
   "id": "placsp-20828238",
   "titulo": "Servicios de protocolo, acomodación, información, visitas guiadas y asistencia al público y a los organizadores, artistas, compañías y productoras en los eventos, exposiciones y actividades en cuya organización intervenga la Sociedad Regional de Educación, Cultura y Deporte, S.L",
   "organo": "Consejo de Administración de la Sociedad Regional de Educación, Cultura y Deporte S.L.",
