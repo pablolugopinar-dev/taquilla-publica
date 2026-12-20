@@ -395,6 +395,31 @@
   "vista_por_primera_vez": "2026-12-15"
  },
  {
+  "tipo": "ayuda",
+  "id": "bdns-949170",
+  "num": "949170",
+  "titulo": "CONVOCATORIA PARTICIPACION CABALGATA DE REYES 2027 AYUNTAMIENTO DE ILLESCAS",
+  "organo": "LOCAL / ILLESCAS / AYUNTAMIENTO DE ILLESCAS",
+  "administracion": "LOCAL",
+  "ambito": "ES425 - Toledo",
+  "importe": 8000,
+  "inicio": null,
+  "fin": "2026-12-22",
+  "plazo": "22/12/2026",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-16",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949170",
+  "sede": null,
+  "bases": "https://illescas.sedelectronica.es",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
   "tipo": "licitacion",
   "id": "placsp-20957888",
   "titulo": "Servicio de coordinación, producción y logística de la Conferencia Anual Europea (Nemo European Anual Conference)",
@@ -2244,6 +2269,31 @@
   "vista_por_primera_vez": "2026-12-14"
  },
  {
+  "tipo": "ayuda",
+  "id": "bdns-949311",
+  "num": "949311",
+  "titulo": "Resolución nº 4295/2026 de 16 de Diciembre de 2026 del Ayuntamiento de Mairena del Aljarafe por el que se aprueba la Convocatoria para el Concurso de Agrupaciones carnavalescas, carrozas, disfraces y plañideras del Carnaval 2027.",
+  "organo": "LOCAL / MAIRENA DEL ALJARAFE / AYUNTAMIENTO DE MAIRENA DEL ALJARAFE",
+  "administracion": "LOCAL",
+  "ambito": "ES618 - Sevilla",
+  "importe": 24350,
+  "inicio": "2026-12-23",
+  "fin": "2027-01-11",
+  "plazo": "11/01/2027",
+  "segmentos": [
+   "creadores"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949311",
+  "sede": "https://sede.mairenadelaljarafe.es/opencms/opencms/sede",
+  "bases": "http://transparencia.mairenadelaljarafe.es/export/sites/mairenadelaljarafe/es/transparencia/.galleries/IND-83-/AYUNTAMIENTO/BOP-ORDENANZA-GENERAL-DE-SUBVENCIONES.pdf",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
   "tipo": "licitacion",
   "id": "placsp-20806968",
   "titulo": "Servicios de organización y gestión de 60 estancias de cuatro semanas en Irlanda para el aprendizaje de idiomas, dirigidas al alumnado de primero de Bachillerato",
@@ -2575,6 +2625,58 @@
   "vista_por_primera_vez": "2026-12-14"
  },
  {
+  "tipo": "ayuda",
+  "id": "bdns-949099",
+  "num": "949099",
+  "titulo": "CONCOCATORIA AYUDAS PARTICIPACIÓN Y PREMIOS CARNAVAL 2027",
+  "organo": "LOCAL / SANTA MARIA DE PALAUTORDERA / AYUNTAMIENTO DE SANTA MARIA DE PALAUTORDERA",
+  "administracion": "LOCAL",
+  "ambito": "ES511 - Barcelona",
+  "importe": 5780,
+  "inicio": "2027-01-01",
+  "fin": "2027-01-15",
+  "plazo": "15/01/2027",
+  "segmentos": [
+   "creadores",
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-16",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949099",
+  "sede": null,
+  "bases": "https://bop.diba.cat/butlleti-del-dia?bopb_dia%5BtipologiaAnunciant%5D=org-640",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949373",
+  "num": "949373",
+  "titulo": "BASES REGULADORAS DEL III CONCURSO DE AGRUPACIONES CARNAVALESCAS DE DOS HERMANAS 2027",
+  "organo": "LOCAL / DOS HERMANAS / AYUNTAMIENTO DE DOS HERMANAS",
+  "administracion": "LOCAL",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 17900,
+  "inicio": "2026-12-22",
+  "fin": "2027-01-15",
+  "plazo": "15/01/2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949373",
+  "sede": null,
+  "bases": "https://sede.doshermanas.es/sta/docs/GetDocumentServlet?CUD=16340664724173535461&HASH_CUD=20b35b40081b875f1329d1606f8a7ccd5525ccd6&APP_CODE=STA",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
   "tipo": "licitacion",
   "id": "placsp-21107270",
   "titulo": "Servicio de producción ejecutiva, técnica y logística del Festival La Mar de Músicas.",
@@ -2613,6 +2715,31 @@
   "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/c8d818c5-909a-4e06-bf25-b2d870f403b6/300976050",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-19"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-950070",
+  "num": "950070",
+  "titulo": "Bases reguladoras y Convocatoria del Concurso Desfile de Comparsas & Grupos de Carnaval na Cidade Tui 2027",
+  "organo": "LOCAL / TUI / AYUNTAMIENTO DE TUI",
+  "administracion": "LOCAL",
+  "ambito": "ES114 - Pontevedra",
+  "importe": 5550,
+  "inicio": "2027-01-08",
+  "fin": "2027-01-18",
+  "plazo": "18/01/2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950070",
+  "sede": "https://concellotui.sedelectronica.gal/?x=GPsLVfkqCWQdJDhD7EZOwvarQTnhY0TX5I4943Bowp431J8NR4AETW9bgmZjZ6kDN6SApFtb24ekzWeTZVCK2RbHBjUJH1NKmxMkvwPIl1h8Y0pCzj6CWzTGPk1Mz*E4qKYmmIBNnV*qIsaTHDJYpX7WocjSlWlj6N4ELrvWqJILh-UUH0es2APFto5zz9R0xb7RTuL4jz4ZbRI4OqLsYQ",
+  "bases": "https://tui.gal/gl/tramites/subvencions-e-axudas",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
  },
  {
   "tipo": "licitacion",
@@ -2694,6 +2821,31 @@
   "vista_por_primera_vez": "2026-12-19"
  },
  {
+  "tipo": "ayuda",
+  "id": "bdns-949153",
+  "num": "949153",
+  "titulo": "APROBACIÓN DE LAS BASES REGULADORAS Y APROBACIÓN DEL GASTO PARA BECAS DE AYUDAS ECONÓMICAS INDIVIDUALES PARA PERSONAS CON TALENTO DEPORTIVO-EJERCICIO 2026",
+  "organo": "LOCAL / LUGO / CONCELLO DE LUGO",
+  "administracion": "LOCAL",
+  "ambito": "ES112 - Lugo",
+  "importe": 26000,
+  "inicio": "2026-12-29",
+  "fin": "2027-01-19",
+  "plazo": "19/01/2027",
+  "segmentos": [
+   "creadores"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-16",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949153",
+  "sede": null,
+  "bases": "www.concellodelugo.org",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
   "tipo": "licitacion",
   "id": "placsp-18956243",
   "titulo": "Contratación por lotes, de los servicios de dinamización, animación científica y teatralizaciones en la Ciudad de las Artes y de las Ciencias SAU, de acuerdo con sus necesidades.",
@@ -2740,6 +2892,60 @@
   "vista_por_primera_vez": "2026-12-14"
  },
  {
+  "tipo": "ayuda",
+  "id": "bdns-949362",
+  "num": "949362",
+  "titulo": "Concurso Regional de Carrozas y Comparsas Vid de Oro Carnaval 2027",
+  "organo": "LOCAL / VALDEPEÑAS / AYUNTAMIENTO DE VALDEPEÑAS",
+  "administracion": "LOCAL",
+  "ambito": "ES - ESPAÑA ",
+  "importe": 23000,
+  "inicio": "2027-01-07",
+  "fin": "2027-01-25",
+  "plazo": "25/01/2027",
+  "segmentos": [
+   "empresas",
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949362",
+  "sede": null,
+  "bases": "https://www.valdepenas.es/festejos/",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949402",
+  "num": "949402",
+  "titulo": "X CONCURSO DRAG QUEEN CIUDAD DE VALDEPEÑAS 2027",
+  "organo": "LOCAL / VALDEPEÑAS / AYUNTAMIENTO DE VALDEPEÑAS",
+  "administracion": "LOCAL",
+  "ambito": "ES - ESPAÑA ",
+  "importe": 4350,
+  "inicio": "2026-12-21",
+  "fin": "2027-01-25",
+  "plazo": "25/01/2027",
+  "segmentos": [
+   "creadores",
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949402",
+  "sede": "https://www.valdepenas.es/festejos/",
+  "bases": "https://www.valdepenas.es/festejos/",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
   "tipo": "licitacion",
   "id": "placsp-21075680",
   "titulo": "Contratación del suministro, transporte, instalación y puesta en funcionamiento de una exposición para niños -de 3 a 12 años- y proyecto didáctico de la misma para su exhibición en el Museu de les Ciències",
@@ -2758,6 +2964,181 @@
   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wOSXTrT1SO3ua%2Fi14w%2FPLA%3D%3D",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-10"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949601",
+  "num": "949601",
+  "titulo": "Resolución de 16 de diciembre de 2026. Ayudas a la producción de largometrajes línea 1",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 1800000,
+  "inicio": "2027-01-07",
+  "fin": "2027-01-27",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949601",
+  "sede": null,
+  "bases": "https://juntadeandalucia.es/boja/2026/92/c02/1",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949602",
+  "num": "949602",
+  "titulo": "Resolución de 16 de diciembre de 2026. Ayudas a la producción de largometrajes línea 2",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 2565000,
+  "inicio": "2027-01-07",
+  "fin": "2027-01-27",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949602",
+  "sede": null,
+  "bases": "https://juntadeandalucia.es/boja/2026/92/c02/1",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949603",
+  "num": "949603",
+  "titulo": "Resolución de 16 de diciembre de 2026. Ayudas a la producción de documentales línea 3",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 850000,
+  "inicio": "2027-01-07",
+  "fin": "2027-01-27",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949603",
+  "sede": null,
+  "bases": "https://juntadeandalucia.es/boja/2026/92/c02/1",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949604",
+  "num": "949604",
+  "titulo": "Resolución de 16 de diciembre de 2026. Desarrollo de proyectos de obras audiovisuales 2027",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 600000,
+  "inicio": "2027-01-07",
+  "fin": "2027-01-27",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949604",
+  "sede": null,
+  "bases": "https://juntadeandalucia.es/eboja/2024/56/BOJA24-056-00038-42069-01_00298874.pdf",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949825",
+  "num": "949825",
+  "titulo": "Resolución de 17 de diciembre de 2026. Tejido Profesional Flamenco línea 1",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 210000,
+  "inicio": "2027-01-07",
+  "fin": "2027-01-27",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949825",
+  "sede": null,
+  "bases": "http://juntadeandalucia.es/boja/2017/60/2",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949826",
+  "num": "949826",
+  "titulo": "Resolución de 17 de diciembre de 2026. Tejido Profesional Flamenco línea 2",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 40000,
+  "inicio": "2027-01-07",
+  "fin": "2027-01-27",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949826",
+  "sede": null,
+  "bases": "http://juntadeandalucia.es/boja/2017/60/2",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949760",
+  "num": "949760",
+  "titulo": "PREMIOS POR LA PARTICIPACIÓN, CONCURSO DE DISFRACES, ELEMENTOS DECORATIVOS, SARDINA Y PUESTA EN ESCENA PARA EL CARNAVAL 2027",
+  "organo": "LOCAL / TORREJÓN DE ARDOZ / AYUNTAMIENTO DE TORREJÓN DE ARDOZ",
+  "administracion": "LOCAL",
+  "ambito": "ES30 - COMUNIDAD DE MADRID",
+  "importe": 75275,
+  "inicio": null,
+  "fin": "2027-01-29",
+  "plazo": "29/01/2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949760",
+  "sede": null,
+  "bases": "https://www.ayto-torrejon.es/sites/default/files/intranet//MiPaginaDescargas/744_Ordenanzas%20subvenciones.pdf",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
  },
  {
   "tipo": "ayuda",
@@ -2786,6 +3167,58 @@
  },
  {
   "tipo": "ayuda",
+  "id": "bdns-948654",
+  "num": "948654",
+  "titulo": "XVII Premio Iberoamericano de Poesía Hermanos Machado, aprobado por Resolución de la Vicepresidencia del Instituto de Cultura y Artes de Sevilla (ICAS) de fecha 11 de diciembre de 2026, del Servicio de Gestión Administrativa y Subvenciones.",
+  "organo": "LOCAL / SEVILLA / INSTITUTO DE LA CULTURA Y DE LAS ARTES DE SEVILLA (ICAS)",
+  "administracion": "LOCAL",
+  "ambito": "ES618 - Sevilla",
+  "importe": 4000,
+  "inicio": null,
+  "fin": "2027-01-31",
+  "plazo": "31/01/2027",
+  "segmentos": [
+   "creadores"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-15",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948654",
+  "sede": null,
+  "bases": "https://icas.sevilla.org/agenda/convocatoria-xv-premio-iberoamericano-de-poesia-hermanos-machado",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949274",
+  "num": "949274",
+  "titulo": "MUESTRA DE TEATRO DE CENTROS DOCENTES Y AFICIONADOS 2027 DE BENALMÁDENA",
+  "organo": "LOCAL / BENALMÁDENA / AYUNTAMIENTO DE BENALMÁDENA",
+  "administracion": "LOCAL",
+  "ambito": "ES617 - Málaga",
+  "importe": 15000,
+  "inicio": "2027-01-11",
+  "fin": "2027-01-31",
+  "plazo": "31/01/2027",
+  "segmentos": [
+   "creadores",
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-16",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949274",
+  "sede": null,
+  "bases": "https://www.benalmadena.es/index_transparencia.php",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
   "id": "bdns-947157",
   "num": "947157",
   "titulo": "Premios al Uso del Valenciano en las Fallas de Xirivella 2027",
@@ -2810,6 +3243,81 @@
   "vista_por_primera_vez": "2026-12-14"
  },
  {
+  "tipo": "ayuda",
+  "id": "bdns-948905",
+  "num": "948905",
+  "titulo": "Resolución de 15 de diciembre de 2026, de la Dirección General de Deporte, por la cual se convocan Premios por la clasificación y preparación en Juegos Olímpicos y Paralímpicos, y en Campeonatos del Mundo y de Europa para el año 2027.",
+  "organo": "AUTONOMICA / COMUNITAT VALENCIANA / SECRETARÍA AUTONÓMICA DE POLÍTICA INSTITUCIONAL Y COHESIÓN TERRITORIAL",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES52 - COMUNIDAD VALENCIANA",
+  "importe": 600000,
+  "inicio": null,
+  "fin": "2027-02-01",
+  "plazo": "01/02/2027",
+  "segmentos": [
+   "creadores"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-15",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948905",
+  "sede": null,
+  "bases": "https://dogv.gva.es/datos/2016/09/27/pdf/2016_7437.pdf",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949353",
+  "num": "949353",
+  "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Deporte, por la que se convocan subvenciones destinadas a la organización de eventos deportivos especiales en la Comunitat Valenciana para el año 2027",
+  "organo": "AUTONOMICA / COMUNITAT VALENCIANA / SECRETARÍA AUTONÓMICA DE POLÍTICA INSTITUCIONAL Y COHESIÓN TERRITORIAL",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES52 - COMUNIDAD VALENCIANA",
+  "importe": 750000,
+  "inicio": null,
+  "fin": "2027-02-01",
+  "plazo": "01/02/2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949353",
+  "sede": null,
+  "bases": "https://docv.gva.es/datos/2016/09/26/pdf/2016_7349.pdf",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949388",
+  "num": "949388",
+  "titulo": "Resolución de 18 de diciembre de 2026, de la Dirección General de Deporte, por la que se convocan, para el año 2027, subvenciones destinadas a favorecer la conciliación deportiva y familiar y la formación y actualización de mujeres deportistas de la Comun",
+  "organo": "AUTONOMICA / COMUNITAT VALENCIANA / SECRETARÍA AUTONÓMICA DE POLÍTICA INSTITUCIONAL Y COHESIÓN TERRITORIAL",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES52 - COMUNIDAD VALENCIANA",
+  "importe": 250000,
+  "inicio": null,
+  "fin": "2027-02-01",
+  "plazo": "01/02/2027",
+  "segmentos": [
+   "creadores"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949388",
+  "sede": null,
+  "bases": "https://dogv.gva.es/es/resultat-dogv?signatura=2024/10971",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
   "tipo": "licitacion",
   "id": "placsp-21070278",
   "titulo": "Ejecución del \"Programa Museográfico de la Colección Arqueológica Espacio Camesa (CAEC)\".",
@@ -2829,6 +3337,332 @@
   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vQn8yMD1edmqb7rCcv76BA%3D%3D",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-10"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949842",
+  "num": "949842",
+  "titulo": "Resolución de 17 de diciembre de 2026. Línea 1",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 75000,
+  "inicio": "2027-01-15",
+  "fin": "2027-02-04",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949842",
+  "sede": null,
+  "bases": "https://juntadeandalucia.es/boja/2026/82/2",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949843",
+  "num": "949843",
+  "titulo": "Resolución de 17 de diciembre de 2026. Línea 2.a)",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 300000,
+  "inicio": "2027-01-15",
+  "fin": "2027-02-04",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949843",
+  "sede": null,
+  "bases": "https://juntadeandalucia.es/boja/2026/82/2",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949844",
+  "num": "949844",
+  "titulo": "Resolución de 17 de diciembre de 2026. Línea 2.b)",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 225000,
+  "inicio": "2027-01-15",
+  "fin": "2027-02-04",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949844",
+  "sede": null,
+  "bases": "https://juntadeandalucia.es/boja/2026/82/2",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949845",
+  "num": "949845",
+  "titulo": "Resolución de 17 de diciembre de 2026. Línea 2.c)",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 175000,
+  "inicio": "2027-01-15",
+  "fin": "2027-02-04",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949845",
+  "sede": null,
+  "bases": "https://juntadeandalucia.es/boja/2026/82/2",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949846",
+  "num": "949846",
+  "titulo": "Resolución de 17 de diciembre de 2026. Línea 2.d)",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 75000,
+  "inicio": "2027-01-15",
+  "fin": "2027-02-04",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949846",
+  "sede": null,
+  "bases": "https://juntadeandalucia.es/boja/2026/82/2",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949847",
+  "num": "949847",
+  "titulo": "Resolución de 17 de diciembre de 2026. Línea 3.a)",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 175000,
+  "inicio": "2027-01-15",
+  "fin": "2027-02-04",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949847",
+  "sede": null,
+  "bases": "https://juntadeandalucia.es/boja/2026/82/2",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949848",
+  "num": "949848",
+  "titulo": "Resolución de 17 de diciembre de 2026. Línea 3.b)",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 100000,
+  "inicio": "2027-01-15",
+  "fin": "2027-02-04",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949848",
+  "sede": null,
+  "bases": "https://juntadeandalucia.es/boja/2026/82/2",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949849",
+  "num": "949849",
+  "titulo": "Resolución de 17 de diciembre de 2026. Línea 4.a)",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 50000,
+  "inicio": "2027-01-15",
+  "fin": "2027-02-04",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949849",
+  "sede": null,
+  "bases": "https://juntadeandalucia.es/boja/2026/82/2",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949850",
+  "num": "949850",
+  "titulo": "Resolución de 17 de diciembre de 2026. Línea 4.b)",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 125000,
+  "inicio": "2027-01-15",
+  "fin": "2027-02-04",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949850",
+  "sede": null,
+  "bases": "https://juntadeandalucia.es/boja/2026/82/2",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949851",
+  "num": "949851",
+  "titulo": "Resolución de 17 de diciembre de 2026. Línea 4.c)",
+  "organo": "AUTONOMICA / ANDALUCÍA / AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES61 - ANDALUCIA",
+  "importe": 250000,
+  "inicio": "2027-01-15",
+  "fin": "2027-02-04",
+  "plazo": "15 días hábiles posteriores",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949851",
+  "sede": null,
+  "bases": "https://juntadeandalucia.es/boja/2026/82/2",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949852",
+  "num": "949852",
+  "titulo": "Resolución de convocatoria para la concesión de subvenciones, en régimen de concurrencia competitiva, para la edición de libros de especial interés cultural o de temáticas y géneros poco difundidos en lengua catalana u occitana",
+  "organo": "AUTONOMICA / CATALUÑA / INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES51 - CATALUÑA",
+  "importe": 800000,
+  "inicio": "2027-01-12",
+  "fin": "2027-02-04",
+  "plazo": "04/02/2027",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "GRAN EMPRESA",
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949852",
+  "sede": null,
+  "bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8355/1838666.pdf",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949853",
+  "num": "949853",
+  "titulo": "CONCURSO DE DISFRACES DEL CARNAVAL SAN PEDRO ALCANTARA 2027, CONVOCADO POR EL EXCMO. AYUNTAMIENTO DE MARBELLA A TRAVES DE LA DELEGACION DE FIESTAS",
+  "organo": "LOCAL / MARBELLA / AYUNTAMIENTO DE MARBELLA",
+  "administracion": "LOCAL",
+  "ambito": "ES617 - Málaga",
+  "importe": 6600,
+  "inicio": "2027-02-05",
+  "fin": "2027-02-06",
+  "plazo": "DIA 05/02/2027 (CONCURSO iNFANTIL) Y 06/02/2027 (CONCURSO ADULTO)DESDE LAS 15:30 HASTA LAS 16:45 H.",
+  "segmentos": [
+   "creadores"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949853",
+  "sede": null,
+  "bases": "https://www.bopmalaga.es/?fecha=31-12-2025",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-948716",
+  "num": "948716",
+  "titulo": "CONCURSO DE DISFRACES DEL CARNAVAL 2027 EN MARBELLA,CONVOCADO POR EL EXCMO. AYUNTAMIENTO DE MARBELLA A TRAVÉS DE LA DELEGACIÓN DE FIESTAS",
+  "organo": "LOCAL / MARBELLA / AYUNTAMIENTO DE MARBELLA",
+  "administracion": "LOCAL",
+  "ambito": "ES617 - Málaga",
+  "importe": 6600,
+  "inicio": "2027-02-12",
+  "fin": "2027-02-13",
+  "plazo": "DIA 13 DE FEBRERO DE 2027,DESDE LAS 15:30 HASTA LAS 16 45 HORAS ANTES DEL INICIO DEL DESFILE",
+  "segmentos": [
+   "creadores"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-15",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948716",
+  "sede": null,
+  "bases": "https://www.bopmalaga.es/?fecha=31-12-2025",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
  },
  {
   "tipo": "ayuda",
@@ -2884,6 +3718,156 @@
  },
  {
   "tipo": "ayuda",
+  "id": "bdns-949579",
+  "num": "949579",
+  "titulo": "DECRETO FORAL 120/2026, de 17 de diciembre, de la DFB, que aprueba bases reguladoras y convocatoria de subvenciones a ayuntamientos, organismos autónomos municipales y Mancomunidades, para promoción, difusión o normalización del uso del euskera en 2027",
+  "organo": "LOCAL / DIPUTACIÓN FORAL DE BIZKAIA / DIPUTACIÓN FORAL DE BIZKAIA",
+  "administracion": "LOCAL",
+  "ambito": "ES213 - Bizkaia",
+  "importe": 700000,
+  "inicio": "2027-01-18",
+  "fin": "2027-02-15",
+  "plazo": "Hasta las 13:30",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949579",
+  "sede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+  "bases": "https://web.bizkaia.eus/es/bob",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949597",
+  "num": "949597",
+  "titulo": "Decreto Foral 118/2026 de 17 de diciembre, bases reguladoras y convocatoria de subvenciones a personas jurídicas sin ánimo de lucro que realicen actividades para la promoción, difusión o normalización del uso del euskera durante el ejercicicio 2027",
+  "organo": "LOCAL / DIPUTACIÓN FORAL DE BIZKAIA / DIPUTACIÓN FORAL DE BIZKAIA",
+  "administracion": "LOCAL",
+  "ambito": "ES213 - Bizkaia",
+  "importe": 1000000,
+  "inicio": "2027-01-18",
+  "fin": "2027-02-15",
+  "plazo": "13:30",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949597",
+  "sede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+  "bases": "https://web.bizkaia.eus/es/bob",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949703",
+  "num": "949703",
+  "titulo": "CONCESIÓN DE SUBVENCIONES DESTINADAS A FINANCIAR ACTIVIDADES DE CULTURA POPULAR Y TRADICIONAL A REALIZAR DENTRO DE LA DEMARCACIÓN DE LA DIPUTACIÓN DE BARCELONA DURANTE EL AÑO 2027, ORGANIZADAS POR ENTIDADES CULTURALES SIN ÁNIMO DE LUCRO",
+  "organo": "LOCAL / DIPUTACIÓN PROV. DE BARCELONA / DIPUTACIÓN PROVINCIAL DE BARCELONA",
+  "administracion": "LOCAL",
+  "ambito": "ES511 - Barcelona",
+  "importe": 475000,
+  "inicio": null,
+  "fin": "2027-02-15",
+  "plazo": "15/02/2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949703",
+  "sede": null,
+  "bases": "https://www.diba.cat/documents/446885/0/Ordenan%C3%A7a+General+Subvencions+17.pdf/01e71b5c-561b-4c94-a7a9-584247c623e5",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949742",
+  "num": "949742",
+  "titulo": "SUBVENCIONES DESTINADAS A FINANCIAR LAS ACTUACIONES A REALIZAR DENTRO DE LA DEMARCACIÓN DE LA DIPUTACIÓN DE BARCELONA DURANTE EL AÑO 2027 POR LAS FEDERACIONES QUE AGRUPAN ENTIDADES DEDICADAS A FOMENTAR Y DIFUNDIR LA CULTURA POPULAR Y TRADICIONAL",
+  "organo": "LOCAL / DIPUTACIÓN PROV. DE BARCELONA / DIPUTACIÓN PROVINCIAL DE BARCELONA",
+  "administracion": "LOCAL",
+  "ambito": "ES511 - Barcelona",
+  "importe": 150000,
+  "inicio": null,
+  "fin": "2027-02-15",
+  "plazo": "15/02/2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949742",
+  "sede": null,
+  "bases": "https://www.diba.cat/documents/446885/0/Ordenan%C3%A7a+General+Subvencions+17.pdf/01e71b5c-561b-4c94-a7a9-584247c623e5",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949219",
+  "num": "949219",
+  "titulo": "EDICIONES DEL SERVICIO DE PATRIMONIO DOCUMENTAL Y BIBLIOGRÁFICO",
+  "organo": "LOCAL / DIPUTACIÓN PROV. DE PONTEVEDRA / PATRIMONIO DOCUMENTAL E BIBLIOGRÁFICO",
+  "administracion": "LOCAL",
+  "ambito": "ES114 - Pontevedra",
+  "importe": 100000,
+  "inicio": "2027-01-19",
+  "fin": "2027-02-18",
+  "plazo": "18/02/2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-16",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949219",
+  "sede": "http://sede.depo.es",
+  "bases": "https://bdns.depo.es/?TCOPEY",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949710",
+  "num": "949710",
+  "titulo": "Aprobación de las bases reguladoras de XXXVII. BEASAIN IDAZLEHIAKETA para el curso 2026-2027",
+  "organo": "LOCAL / BEASAIN / AYUNTAMIENTO DE BEASAIN",
+  "administracion": "LOCAL",
+  "ambito": "ES212 - Gipuzkoa",
+  "importe": 4560,
+  "inicio": null,
+  "fin": "2027-02-18",
+  "plazo": "18/02/2027 a las 14:00",
+  "segmentos": [
+   "creadores"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949710",
+  "sede": null,
+  "bases": "https://www.beasain.eus/es/dirulaguntzen-plan-estrategikoa-2/7351-plan-estrategico-de-subvenciones-2026-2028",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
   "id": "bdns-947860",
   "num": "947860",
   "titulo": "RESOLUCIÓN DEL DIRECTOR GENERAL DEL ICA POR LA QUE SE CONVOCA LA CONCESIÓN DE AYUDAS ECONÓMICAS, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, A PROFESIONALES DEL SECTOR AUDIOVISUAL PARA LA PRODUCCIÓN DE CORTOMETRAJES",
@@ -2906,6 +3890,35 @@
   "bases": "https://www.borm.es/#/home/anuncio/01-06-2016/4818",
   "fuente": "BDNS",
   "vista_por_primera_vez": "2026-12-14"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-948657",
+  "num": "948657",
+  "titulo": "XXII PREMIOS CIENTIFICOTÉCNICOS \"CIUTAT D'ALGEMESÍ\"",
+  "organo": "LOCAL / ALGEMESÍ / AYUNTAMIENTO DE ALGEMESÍ",
+  "administracion": "LOCAL",
+  "ambito": "ES523 - Valencia / València",
+  "importe": 15000,
+  "inicio": "2026-12-15",
+  "fin": "2027-02-28",
+  "plazo": "28/02/2027",
+  "segmentos": [
+   "creadores",
+   "empresas",
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-15",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948657",
+  "sede": null,
+  "bases": "https://transparencia.algemesi.es/?page_id=13",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
  },
  {
   "tipo": "ayuda",
@@ -2934,6 +3947,131 @@
  },
  {
   "tipo": "ayuda",
+  "id": "bdns-949584",
+  "num": "949584",
+  "titulo": "31º CONCURSO DE CUENTOS Y NARACCIÓN BREVE VÍCTOR ALARI 2027",
+  "organo": "LOCAL / CUBELLES / AYUNTAMIENTO DE CUBELLES",
+  "administracion": "LOCAL",
+  "ambito": "ES511 - Barcelona",
+  "importe": 3840,
+  "inicio": "2026-12-28",
+  "fin": "2027-03-12",
+  "plazo": "12/03/2027",
+  "segmentos": [
+   "creadores"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949584",
+  "sede": "https://ovac.cubelles.cat/",
+  "bases": "https://www.radiocubelles.cat/cp/concurs-de-contes-victor-alari/",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-948582",
+  "num": "948582",
+  "titulo": "CONCESIÓN DE PREMIOS CON MOTIVO DE LA CELEBRACIÓN DE CONCURSOS DEL CARNAVAL DE LA CANONJA",
+  "organo": "LOCAL / CANONJA, LA / AYUNTAMIENTO DE CANONJA, LA",
+  "administracion": "LOCAL",
+  "ambito": "ES514 - Tarragona",
+  "importe": 8000,
+  "inicio": null,
+  "fin": "2027-03-15",
+  "plazo": "15/03/2027",
+  "segmentos": [
+   "creadores"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-15",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948582",
+  "sede": null,
+  "bases": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/inicio",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949586",
+  "num": "949586",
+  "titulo": "DECRETO FORAL 119/2026, de 17 de diciembre, de la DFB de aprobación de bases reguladoras y convocatoria de subvenciones destinadas a varios tipos de empresas para la promoción del uso del euskera durante el ejercicio 2027.",
+  "organo": "LOCAL / DIPUTACIÓN FORAL DE BIZKAIA / DIPUTACIÓN FORAL DE BIZKAIA",
+  "administracion": "LOCAL",
+  "ambito": "ES213 - Bizkaia",
+  "importe": 300000,
+  "inicio": "2027-01-18",
+  "fin": "2027-03-15",
+  "plazo": "Hasta las 13:30",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949586",
+  "sede": "https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios",
+  "bases": "https://web.bizkaia.eus/es/bob",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-948472",
+  "num": "948472",
+  "titulo": "RESOLUCIÓN DEL DIRECTOR GENERAL DEL ICA POR LA QUE SE CONVOCA LA CONCESIÓN DE AYUDAS ECONÓMICAS, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, A PROFESIONALES DEL SECTOR AUDIOVISUAL PARA EL DESARROLLO DE PROYECTOS.",
+  "organo": "AUTONOMICA / REGIÓN DE MURCIA / INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES62 - REGION DE MURCIA",
+  "importe": 120000,
+  "inicio": "2026-12-18",
+  "fin": "2027-03-16",
+  "plazo": "16/03/2027",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-14",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948472",
+  "sede": null,
+  "bases": "https://www.borm.es/#/home/anuncio/01-06-2016/4818",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-948619",
+  "num": "948619",
+  "titulo": "RESOLUCIÓN DEL DIRECTOR GENERAL DEL ICA POR LA QUE SE CONVOCA CONCESIÓN DE AYUDAS ECONÓMICAS, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, DESTINADAS A LA PRODUCCIÓN DE OBRAS AUDIOVISUALES PARA CINE, TELEVISIÓN Y PLATAFORMAS DIGITALES",
+  "organo": "AUTONOMICA / REGIÓN DE MURCIA / INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES62 - REGION DE MURCIA",
+  "importe": 700000,
+  "inicio": "2026-12-19",
+  "fin": "2027-03-30",
+  "plazo": "30/03/2027",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-15",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948619",
+  "sede": null,
+  "bases": "https://www.borm.es/#/home/anuncio/01-06-2016/4818",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
   "id": "bdns-947472",
   "num": "947472",
   "titulo": "RESOLUCIÓN DEL DIRECTOR GENERAL DEL ICA, POR LA QUE SE CONVOCAN AYUDAS ECONÓMICAS, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, DESTINADAS A PROFESIONALES DE LAS ARTES PLÁSTICAS Y VISUALES PARA PROYECTOS EXPOSITIVOS NACIONALES E INTERNACIONALES",
@@ -2958,6 +4096,106 @@
   "bases": "https://www.borm.es/#/home/anuncio/01-06-2016/4818",
   "fuente": "BDNS",
   "vista_por_primera_vez": "2026-12-14"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949208",
+  "num": "949208",
+  "titulo": "RESOLUCIÓN DEL DIRECTOR GENERAL DEL INSTITUTO DE LAS INDUSTRIAS CULTURALES Y LAS ARTES DE LA REGIÓN DE MURCIA, POR LA QUE SE CONVOCAN AYUDAS A LA PRODUCCIÓN DE VIDEOCLIPS",
+  "organo": "AUTONOMICA / REGIÓN DE MURCIA / INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES62 - REGION DE MURCIA",
+  "importe": 150000,
+  "inicio": null,
+  "fin": "2027-03-31",
+  "plazo": "31/03/2027",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-16",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949208",
+  "sede": null,
+  "bases": "https://www.borm.es/#/home/anuncio/01-06-2016/4818",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949458",
+  "num": "949458",
+  "titulo": "Convocatoria II Premio Alejandro Nieto, Estudios de Derecho Administrativo y su historia",
+  "organo": "LOCAL / DIPUTACIÓN PROV. DE PALENCIA / DIPUTACIÓN PROVINCIAL DE PALENCIA",
+  "administracion": "LOCAL",
+  "ambito": "ES414 - Palencia",
+  "importe": 4000,
+  "inicio": null,
+  "fin": "2027-04-26",
+  "plazo": "26/04/2027",
+  "segmentos": [
+   "creadores"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949458",
+  "sede": "https://sede.diputaciondepalencia.es/opensiac/action/main?method=enter",
+  "bases": "https://www.diputaciondepalencia.es/sitio/transparencia-participacion/texto-normativo/ordenanza-general-concesion-subvenciones",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949990",
+  "num": "949990",
+  "titulo": "PREMIO DE ENSAYO MIGUEL DE UNAMUNO EDICION XXVIII",
+  "organo": "LOCAL / BILBAO / AYUNTAMIENTO DE BILBAO",
+  "administracion": "LOCAL",
+  "ambito": "ES213 - Bizkaia",
+  "importe": 12000,
+  "inicio": "2027-02-15",
+  "fin": "2027-04-30",
+  "plazo": "30/04/2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949990",
+  "sede": "www.bilbao.eus",
+  "bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-20977",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949999",
+  "num": "949999",
+  "titulo": "PREMIO DE POESIA BLAS DE OTERO-ANGELA FIGUERA 2027",
+  "organo": "LOCAL / BILBAO / AYUNTAMIENTO DE BILBAO",
+  "administracion": "LOCAL",
+  "ambito": "ES213 - Bizkaia",
+  "importe": 11000,
+  "inicio": "2027-03-15",
+  "fin": "2027-05-30",
+  "plazo": "30/05/2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949999",
+  "sede": "www.bilbao.eus",
+  "bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-20977",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
  },
  {
   "tipo": "licitacion",
@@ -3705,5 +4943,690 @@
   "bases": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_",
   "fuente": "BDNS",
   "vista_por_primera_vez": "2026-12-14"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-948304",
+  "num": "948304",
+  "titulo": "Convocatoria Sección Juvenil 50 Certamen Bandas de Música. 2027",
+  "organo": "LOCAL / DIPUTACIÓN PROV. DE VALENCIA / DIPUTACIÓN PROVINCIAL DE VALENCIA",
+  "administracion": "LOCAL",
+  "ambito": "ES523 - Valencia / València",
+  "importe": 16315,
+  "inicio": null,
+  "fin": null,
+  "plazo": "10 días hábiles",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-14",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948304",
+  "sede": "https://www.sede.dival.es/",
+  "bases": "https://www.dival.es/sites/default/files/portal-de-transparencia/2024%2012%2004%20OGS.%20Consolidada.2025.CAS_.pdf",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-948357",
+  "num": "948357",
+  "titulo": "CONVOCATORIA 2027 AYUDAS Y PREMIOS DEL CONCURSO DE CARNAVAL (CARNAVAL27)",
+  "organo": "LOCAL / VILASSAR DE MAR / AYUNTAMIENTO DE VILASSAR DE MAR",
+  "administracion": "LOCAL",
+  "ambito": "ES51 - CATALUÑA",
+  "importe": 8000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "HASTA EL 28 DE ENERO DE 2027.",
+  "segmentos": [
+   "creadores",
+   "empresas",
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-14",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948357",
+  "sede": null,
+  "bases": "https://bop.diba.cat/anunci/3716250/aprovacio-inicial-de-la-modificacio-de-les-bases-del-concurs-de-carnaval-ajuntament-de-vilassar-de-mar",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-948387",
+  "num": "948387",
+  "titulo": "LÍNEA DE SUBVENCIÓN 6.3: CARNAVALES 2027",
+  "organo": "LOCAL / ERRENTERIA / AYUNTAMIENTO DE ERRENTERIA",
+  "administracion": "LOCAL",
+  "ambito": "ES21 - PAIS VASCO",
+  "importe": 25000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "Finalizará transcurridos 20 días hábiles desde su publicación en el Boletín Oficial de Gipuzkoa",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-14",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948387",
+  "sede": "https://errenteria.eus/",
+  "bases": "https://errenteria.eus/es/zu/subvenciones/#cultura",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-948445",
+  "num": "948445",
+  "titulo": "CONCURSO DE GRUPOS DEL 50º FESTIVAL INTERNACIONAL DE JAZZ DE GETXO",
+  "organo": "LOCAL / GETXO / AYUNTAMIENTO DE GETXO",
+  "administracion": "LOCAL",
+  "ambito": "ES213 - Bizkaia",
+  "importe": 18750,
+  "inicio": null,
+  "fin": null,
+  "plazo": "13 de febrero de 2027",
+  "segmentos": [
+   "creadores"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-14",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948445",
+  "sede": "https://sede.getxo-kultura.eus/info.0",
+  "bases": "https://www.bizkaia.eus/es/bob",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-948513",
+  "num": "948513",
+  "titulo": "CONVOCATORIA REGULADORA DE SUBVENCIONES EN RÉGIMEN DE CONCURRENCIA COMPETITIVA DESTINADAS A AYUNTAMIENTOS, ENTIDADES LOCALES MENORES Y ASOCIACIONES TAURINAS PARA LA CELEBRACIÓN DE FESTEJOS TAURINOS TRADICIONALES, DIVULGACIÓN CULTURAL Y FOMENTO PRÁCTICO",
+  "organo": "LOCAL / DIPUTACIÓN PROV. DE BADAJOZ / DIPUTACIÓN PROVINCIAL DE BADAJOZ",
+  "administracion": "LOCAL",
+  "ambito": "ES431 - Badajoz",
+  "importe": 50000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "20 dias habiles,a partir del dia siguiente al de la publicaicon extracto convocatoria en BOP",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-14",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948513",
+  "sede": "https://sede.dip-badajoz.es",
+  "bases": "https://sede.dip-badajoz.es/portal/entidades.do?ent_id=18&idioma=1",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-948640",
+  "num": "948640",
+  "titulo": "II Premio Internacional de Pintura de la Ciudad de Sevilla, aprobado por Resolución de la Vicepresidencia del Instituto de Cultura y Artes de Sevilla (ICAS) de fecha 6 de marzo de 2026, del Servicio de Gestión Administrativa y Subvenciones.",
+  "organo": "LOCAL / SEVILLA / INSTITUTO DE LA CULTURA Y DE LAS ARTES DE SEVILLA (ICAS)",
+  "administracion": "LOCAL",
+  "ambito": "ES618 - Sevilla",
+  "importe": 30000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "40 días naturales a partir del día siguiente de su publicación",
+  "segmentos": [
+   "creadores"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-15",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948640",
+  "sede": null,
+  "bases": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1775775690163-final-92687c0.pdf",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-948869",
+  "num": "948869",
+  "titulo": "EXTRACTO CONVOCATORIA ABIERTA SUBVENCIONES A ASOCIACIONES JUVENILES SIN ANIMO DE LUCRO DE LA PROVINCIA DE BADAJOZ PARA LA CELEBRACIÓN ACTIVIDADES CULTURALES, FORMATIVAS Y TIEMPO LIBRE QUE FOMENTEN LA PARTICIPACIÓN CIUDADANA DE LOS JOVENES 2027",
+  "organo": "LOCAL / DIPUTACIÓN PROV. DE BADAJOZ / DIPUTACIÓN PROVINCIAL DE BADAJOZ",
+  "administracion": "LOCAL",
+  "ambito": "ES431 - Badajoz",
+  "importe": 150000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "Hasta el 30 de junio de 2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-15",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948869",
+  "sede": null,
+  "bases": "https://www.dip-badajoz.es/diputacion/subvenciones/index.php",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949018",
+  "num": "949018",
+  "titulo": "Ayudas a deportistas federados de Saucedilla 2026",
+  "organo": "LOCAL / SAUCEDILLA / AYUNTAMIENTO DE SAUCEDILLA",
+  "administracion": "LOCAL",
+  "ambito": "ES432 - Cáceres",
+  "importe": 6000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "Diez días hábiles contados desde el día siguiente al de la publicación en el BOP de Cáceres",
+  "segmentos": [
+   "creadores"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-16",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949018",
+  "sede": "https://saucedilla.sedelectronica.es",
+  "bases": "https://bop.dip-caceres.es/bop/index.html",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949238",
+  "num": "949238",
+  "titulo": "Acuerdo de la JGL de 01.12.2026 por la que se convocan subvenciones al tejido asociativo de Cájar, 2026",
+  "organo": "LOCAL / CÁJAR / AYUNTAMIENTO DE CÁJAR",
+  "administracion": "LOCAL",
+  "ambito": "ES614 - Granada",
+  "importe": 25000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "15 DÍAS NATURALES A CONTAR DESDE EL SIGUIENTE A LA PUBLICACIÓN DEL EXTRACTO EN BOP",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-16",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949238",
+  "sede": "https://cajar.sedelectronica.es",
+  "bases": "https://cajar.sedelectronica.es",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949263",
+  "num": "949263",
+  "titulo": "CONVOCATORIA DE SUBVENCIONES DESTINADAS A EMPRESAS O AUTÓNOMOS DEL SECTOR DE LA PRODUCCIÓN CINEMATOGRÁFICA O AUDIOVISUAL QUE DESARROLLEN PROYECTOS DURANTE 2027",
+  "organo": "LOCAL / DIPUTACIÓN PROV. DE BADAJOZ / DIPUTACIÓN PROVINCIAL DE BADAJOZ",
+  "administracion": "LOCAL",
+  "ambito": "ES431 - Badajoz",
+  "importe": 400000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "1 mes a partir del día siguiente a la publicación del extracto de la convocatoria en el BOP",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-16",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949263",
+  "sede": null,
+  "bases": "https://www.dip-badajoz.es/diputacion/subvenciones/index.php",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949270",
+  "num": "949270",
+  "titulo": "RESOLUCIÓN RECTORAL 312/2026 DE LA UNIVERSIDAD INTERNACIONAL DE ANDALUCÍA, POR LA QUE SE CONVOCAN, EN EL MARCO DEL PROGRAMA AGITACIÓN CIENTÍFICA 2026-2027, AYUDAS A LA CREACIÓN E INVESTIGACIÓN DESTINADAS A RESIDENCIAS CIENTÍFICO-ARTÍSTICAS.",
+  "organo": "OTROS / UNIVERSIDAD INTERNACIONAL DE ANDALUCÍA",
+  "administracion": "OTROS",
+  "ambito": "XXXX - TODO EL MUNDO",
+  "importe": 18000,
+  "inicio": "2026-12-23",
+  "fin": null,
+  "plazo": "29 de enero de 2027 a las 14:00h horas",
+  "segmentos": [
+   "empresas"
+  ],
+  "beneficiarios": [
+   "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-16",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949270",
+  "sede": null,
+  "bases": "https://www.unia.es/bounia",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949308",
+  "num": "949308",
+  "titulo": "Ayudas económicas para actividades culturales 2026",
+  "organo": "LOCAL / TIVISSA / AYUNTAMIENTO DE TIVISSA",
+  "administracion": "LOCAL",
+  "ambito": "ES514 - Tarragona",
+  "importe": 20000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "1 mes des de la publicación",
+  "segmentos": [
+   "creadores"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949308",
+  "sede": "www.tivissa.cat",
+  "bases": "https://www.dipta.cat/bopt/web/anunci/133929/bases-i-convocatoria-subvencions-per-a-activitats-de-caracter-cultural-recreatiu-i-de-lleure-per-a-l-any-2014-termini-presentacio-sol-licituds-ajuntament-tivissa",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949375",
+  "num": "949375",
+  "titulo": "SUBVENCION PARA ACTIVIDADES CULTURALES",
+  "organo": "LOCAL / BILBAO / AYUNTAMIENTO DE BILBAO",
+  "administracion": "LOCAL",
+  "ambito": "ES213 - Bizkaia",
+  "importe": 173200,
+  "inicio": null,
+  "fin": null,
+  "plazo": "El 19 de febrero del 2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949375",
+  "sede": "www.bilbao.eus",
+  "bases": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/07/20160720a138.pdf#page=43",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949382",
+  "num": "949382",
+  "titulo": "FOMENTO DEL USO DEL EUSKERA",
+  "organo": "LOCAL / BILBAO / AYUNTAMIENTO DE BILBAO",
+  "administracion": "LOCAL",
+  "ambito": "ES213 - Bizkaia",
+  "importe": 270000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "19 de febrero de 2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949382",
+  "sede": "www.bilbao.eus",
+  "bases": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/07/20160720a138.pdf#page=43",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949384",
+  "num": "949384",
+  "titulo": "APOYO A PROGRAMAS DEL MUNDO ESCOLAR",
+  "organo": "LOCAL / BILBAO / AYUNTAMIENTO DE BILBAO",
+  "administracion": "LOCAL",
+  "ambito": "ES213 - Bizkaia",
+  "importe": 35000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "19 de febrero de 2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949384",
+  "sede": "www.bilbao.eus",
+  "bases": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/07/20160720a138.pdf#page=43",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949398",
+  "num": "949398",
+  "titulo": "FIESTAS DE BARRIOS",
+  "organo": "LOCAL / BILBAO / AYUNTAMIENTO DE BILBAO",
+  "administracion": "LOCAL",
+  "ambito": "ES213 - Bizkaia",
+  "importe": 95000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "19 de febrero de 2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949398",
+  "sede": "www.bilbao.eus",
+  "bases": "http://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/07/20160720a138.pdf#page=43",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949420",
+  "num": "949420",
+  "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Deporte, por la cual se convocan subvenciones destinadas a la ejecución de proyectos singulares en el ámbito del deporte y la actividad física para el año 2027",
+  "organo": "AUTONOMICA / COMUNITAT VALENCIANA / SECRETARÍA AUTONÓMICA DE POLÍTICA INSTITUCIONAL Y COHESIÓN TERRITORIAL",
+  "administracion": "AUTONOMICA",
+  "ambito": "ES52 - COMUNIDAD VALENCIANA",
+  "importe": 350000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "15 días hábiles a contar desde el día siguiente a la publicación en el DOGV",
+  "segmentos": [
+   "creadores",
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949420",
+  "sede": null,
+  "bases": "https://dogv.gva.es/datos/2018/08/21/pdf/2018_8004.pdf",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949476",
+  "num": "949476",
+  "titulo": "Concurso Carnaval y Entierro de la Sardina 2027",
+  "organo": "LOCAL / LEGANÉS / AYUNTAMIENTO DE LEGANÉS",
+  "administracion": "LOCAL",
+  "ambito": "ES30 - COMUNIDAD DE MADRID",
+  "importe": 54000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "25 de enero de 2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949476",
+  "sede": null,
+  "bases": "HTTPS://sede.leganes.org",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949628",
+  "num": "949628",
+  "titulo": "BASES Y CONVOCATORIA SUBVENCIONES ASOCIACIONES CULTURALES 2026",
+  "organo": "LOCAL / VILLADANGOS DEL PÁRAMO / AYUNTAMIENTO DE VILLADANGOS DEL PÁRAMO",
+  "administracion": "LOCAL",
+  "ambito": "ES413 - León",
+  "importe": 8883.96,
+  "inicio": null,
+  "fin": null,
+  "plazo": "20 días hábiles a contar desde el día siguiente a publicación en BOP",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949628",
+  "sede": "villadangosdelparamo.sedelectronica.es/info.0",
+  "bases": "www.aytovilladangosdelparamo.es",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949629",
+  "num": "949629",
+  "titulo": "BASES CABALGATA DE REYES 2027",
+  "organo": "LOCAL / MOS / AYUNTAMIENTO DE MOS",
+  "administracion": "LOCAL",
+  "ambito": "ES114 - Pontevedra",
+  "importe": 11000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "10 DÍAS HABILES DESPUÉS DE LA PUBLICACIÓN EXTRACTO EN BOPPO",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-17",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949629",
+  "sede": "https://mos.sedelectronica.gal/info.0",
+  "bases": "www.mos.es",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949987",
+  "num": "949987",
+  "titulo": "XXXIX EDICION DEL CONCURSO DE BILBAINADAS 2027",
+  "organo": "LOCAL / BILBAO / AYUNTAMIENTO DE BILBAO",
+  "administracion": "LOCAL",
+  "ambito": "ES213 - Bizkaia",
+  "importe": 5270,
+  "inicio": null,
+  "fin": null,
+  "plazo": "1 de junio de 2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949987",
+  "sede": "www.bilbao.eus",
+  "bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-20977",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949993",
+  "num": "949993",
+  "titulo": "FESTIVAL FANT 2027",
+  "organo": "LOCAL / BILBAO / AYUNTAMIENTO DE BILBAO",
+  "administracion": "LOCAL",
+  "ambito": "ES213 - Bizkaia",
+  "importe": 15250,
+  "inicio": null,
+  "fin": null,
+  "plazo": "El 28 de marzo de 2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949993",
+  "sede": "www.bilbao.eus",
+  "bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-20977",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949996",
+  "num": "949996",
+  "titulo": "XXX CERTAMEN DE TEATRO ESCOLAR 2027",
+  "organo": "LOCAL / BILBAO / AYUNTAMIENTO DE BILBAO",
+  "administracion": "LOCAL",
+  "ambito": "ES213 - Bizkaia",
+  "importe": 8000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "12/03/2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949996",
+  "sede": "www.bilbao.eus",
+  "bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-20977",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-949998",
+  "num": "949998",
+  "titulo": "XLIV EDICION CONCURSO DE CUENTOS GABRIEL ARESTI",
+  "organo": "LOCAL / BILBAO / AYUNTAMIENTO DE BILBAO",
+  "administracion": "LOCAL",
+  "ambito": "ES213 - Bizkaia",
+  "importe": 14000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "30 de marzo de 2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949998",
+  "sede": "www.bilbao.eus",
+  "bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-20977",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-950009",
+  "num": "950009",
+  "titulo": "ARTISTAS EN RESIDENCIA BILBAOESZENA 2027",
+  "organo": "LOCAL / BILBAO / AYUNTAMIENTO DE BILBAO",
+  "administracion": "LOCAL",
+  "ambito": "ES213 - Bizkaia",
+  "importe": 12000,
+  "inicio": null,
+  "fin": null,
+  "plazo": "10 de abril de 2027",
+  "segmentos": [
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950009",
+  "sede": "www.bilbao.eus",
+  "bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-20977",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-950103",
+  "num": "950103",
+  "titulo": "Decreto de 10 de diciembre de 2026 de la Teniente de Alcaldesa Delegada del Área de Fomento de la Cultura y Participación Ciudadana, por el que se convoca el Concurso de Agrupaciones del Carnaval de Puerto Real 2027.",
+  "organo": "LOCAL / PUERTO REAL / AYUNTAMIENTO DE PUERTO REAL",
+  "administracion": "LOCAL",
+  "ambito": "ES612 - Cádiz",
+  "importe": 6675,
+  "inicio": null,
+  "fin": null,
+  "plazo": "10 días naturales desde el día siguiente a la publicación en el BOP",
+  "segmentos": [
+   "creadores",
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950103",
+  "sede": "https://puertoreal.sedelectronica.es/",
+  "bases": "Pendiente de publicación",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "ayuda",
+  "id": "bdns-950105",
+  "num": "950105",
+  "titulo": "Decreto de 10/12/26 de la Teniente de Alcaldesa Delegada del Área de Fomento de la Cultura y de Participación Ciudadana del Ayuntamiento de Puerto Real, por el que se convoca el \"Concurso de Disfraces de Cabalgata del Humor Carnaval de Puerto Real 2027\".",
+  "organo": "LOCAL / PUERTO REAL / AYUNTAMIENTO DE PUERTO REAL",
+  "administracion": "LOCAL",
+  "ambito": "ES612 - Cádiz",
+  "importe": 3480,
+  "inicio": null,
+  "fin": null,
+  "plazo": "10 días naturales desde la publicación de la Convocatoria en el BOP",
+  "segmentos": [
+   "creadores",
+   "entidades"
+  ],
+  "beneficiarios": [
+   "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+   "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  ],
+  "registrada": "2026-12-18",
+  "enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950105",
+  "sede": "https://puertoreal.sedelectronica.es/",
+  "bases": "Pendiente de publicación",
+  "fuente": "BDNS",
+  "vista_por_primera_vez": "2026-12-21"
  }
 ]
