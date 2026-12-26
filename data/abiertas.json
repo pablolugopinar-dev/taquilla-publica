@@ -1,26 +1,6 @@
 [
  {
   "tipo": "licitacion",
-  "id": "placsp-21178625",
-  "titulo": "El objeto del contrato es la realización de trabajos de limpieza, consolidación, conservación y restauración de la pintura mural o trampantojo existente en la Ermita de Nuestra Señora de la Soledad.",
-  "organo": "Alcaldía del Ayuntamiento de La Puebla de Montalbán",
-  "ambito": "Toledo",
-  "nuts": "ES425",
-  "importe": 26548.0,
-  "cpvs": [
-   "92522200",
-   "45454100"
-  ],
-  "expediente": "2139/2026",
-  "fin": "2026-12-25",
-  "plazo": "25/12/2026 00:00",
-  "actualizado": "2026-12-16T14:55:02.780+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ogAlb6P8HlaOUi78BmzhOQ%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-23"
- },
- {
-  "tipo": "licitacion",
   "id": "placsp-21178561",
   "titulo": "diseño, gestión, montaje y desmontaje del stand, información turística y promoción de los productos de proximidad de los territorios rurales que representarán a MadRural en Fitur 2027",
   "organo": "Presidencia de la Asociación para el Desarrollo Integral de la Sierra Oeste de Madrid",
@@ -4918,6 +4898,26 @@
   "bases": "http://juntadeandalucia.es/boja/2017/60/2",
   "fuente": "BDNS",
   "vista_por_primera_vez": "2026-12-21"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21205488",
+  "titulo": "Contratación del servicio de visitas turísticas guiadas y la contratación del servicio de visitas turísticas teatralizadas 2027.(Prórrogas 2028-2029).",
+  "organo": "Consejo de Administración de la Sociedad Mixta para la Promoción del Turismo de Valladolid, S.L",
+  "ambito": "Valladolid",
+  "nuts": "ES418",
+  "importe": 160000.0,
+  "cpvs": [
+   "92312110",
+   "63514000"
+  ],
+  "expediente": "2026/99",
+  "fin": "2027-01-27",
+  "plazo": "27/01/2027 23:59",
+  "actualizado": "2026-12-25T18:07:41.308+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fIDJalxJeW6P66GS%2BONYvQ%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-26"
  },
  {
   "tipo": "licitacion",
