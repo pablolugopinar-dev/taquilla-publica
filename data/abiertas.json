@@ -4375,6 +4375,25 @@
  },
  {
   "tipo": "licitacion",
+  "id": "placsp-21207460",
+  "titulo": "El objeto del contrato es la prestación de los servicios de diseño, montaje, decoración, soporte técnico, asistencia, mantenimiento y desmontaje necesarios para el stand agrupado de empresas asturianas en el stand institucional de Asturias en Salón Gourmets de Madrid 2027.",
+  "organo": "Direccion General de la Sociedad de Promoción Exterior del Principado de Asturias, S.A. (ASTUREX)",
+  "ambito": "Asturias",
+  "nuts": "ES120",
+  "importe": 130000.0,
+  "cpvs": [
+   "79950000"
+  ],
+  "expediente": "C/253/2026",
+  "fin": "2027-01-21",
+  "plazo": "21/01/2027 09:00",
+  "actualizado": "2026-12-27T18:17:28.108+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XDzR0529Z5h6nTs9LZ9RhQ%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2026-12-28"
+ },
+ {
+  "tipo": "licitacion",
   "id": "placsp-21154436",
   "titulo": "Servicio de dirección artística y secretaría técnica de eventos de SINRPOMI",
   "organo": "Vicepresidencia del Consejo de Administración de la Sociedad Insular para la Promoción de las Personas con Discapacidad S.L.",
