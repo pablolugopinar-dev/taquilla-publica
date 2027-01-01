@@ -1,0 +1,345 @@
+{
+ "generado": "2027-01-01T02:23:09+00:00",
+ "modo": "licitaciones",
+ "hoy": "2027-01-01",
+ "desde": "2026-12-25",
+ "ayudas": [],
+ "licitaciones": [
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21241422",
+   "titulo": "Servicios necesarios para la promoción, comunicación y difusión turística de la provincia de Cuenca",
+   "organo": "Presidencia de la Diputación Provincial de Cuenca",
+   "ambito": "Cuenca",
+   "nuts": "ES423",
+   "importe": 343850.0,
+   "cpvs": [
+    "79341400",
+    "72413000",
+    "92111200",
+    "79342000"
+   ],
+   "expediente": "74P/26",
+   "fin": "2027-01-29",
+   "plazo": "29/01/2027 14:00",
+   "actualizado": "2026-12-31T16:21:02.773+01:00",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WdFU1fQeEmh4zIRvjBVCSw%3D%3D",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2027-01-01"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21241431",
+   "titulo": "Servicio de actividades y ocio juvenil del Área de Juventud de la Concejalía de Educación y Cultutra",
+   "organo": "Junta de Gobierno del Ayuntamiento Las Rozas",
+   "ambito": "Madrid",
+   "nuts": "ES300",
+   "importe": 148583.28,
+   "cpvs": [
+    "80500000",
+    "92300000"
+   ],
+   "expediente": "43192/2026",
+   "fin": "2027-01-15",
+   "plazo": "15/01/2027 23:59",
+   "actualizado": "2026-12-31T13:59:59.191+01:00",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8G9vq3BkJeVJ8Trn0ZPzLw%3D%3D",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2027-01-01"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21241498",
+   "titulo": "Servicio de montaje, mantenimiento y desmontaje de la exposición Isabel Farnesio. Cinco veces reina, en la Galería de las Colecciones Reales Madrid",
+   "organo": "Consejo de Administración del Patrimonio Nacional",
+   "ambito": "España",
+   "nuts": "ES",
+   "importe": 214876.03,
+   "cpvs": [
+    "79950000"
+   ],
+   "expediente": "202670PA0609",
+   "fin": "2027-02-02",
+   "plazo": "02/02/2027 23:59",
+   "actualizado": "2026-12-31T09:58:52.498+01:00",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9jEHx0ObUOSdkQsA7ROvsg%3D%3D",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2027-01-01"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21241556",
+   "titulo": "servicio de organización y producción de los eventos XXXIV, XXXV y XXXVI Concurso de Vinos de Guía de Isora, correspondientes a las anualidades 2027, 2028 y 2029.",
+   "organo": "Alcaldía del Ayuntamiento de Guía de Isora",
+   "ambito": "Tenerife",
+   "nuts": "ES709",
+   "importe": 98878.73,
+   "cpvs": [
+    "79952100",
+    "79952000"
+   ],
+   "expediente": "10916/2026",
+   "fin": "2027-01-14",
+   "plazo": "14/01/2027 23:59",
+   "actualizado": "2026-12-30T22:33:55.560+01:00",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tPAK8swDvXP5Rey58Yagpg%3D%3D",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2027-01-01"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21232476",
+   "titulo": "Servicio de prestaciones técnicas y medios humanos para la producción de los programas y piezas audiovisuales para las campañas sobre Causas Sociales, dentro de las iniciativas de Responsabilidad Social Corporativa para 2027",
+   "organo": "Televisión Pública de Canarias, S.A.",
+   "ambito": "Canarias",
+   "nuts": "ES7",
+   "importe": 91469.07,
+   "cpvs": [
+    "92221000"
+   ],
+   "expediente": "TVPC_21S_26",
+   "fin": "2027-01-14",
+   "plazo": "14/01/2027 23:59",
+   "actualizado": "2026-12-30T19:41:58.018+01:00",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RECrUew%2Br82dkQsA7ROvsg%3D%3D",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2026-12-31"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21232536",
+   "titulo": "Producción integral de la serie de podcast en directo \"Women Rural Talks Teruel\" y de producción audiovisual y difusión del evento final demo day, del programa TRAMA",
+   "organo": "Dirección Gerencia de la Fundación Aragón Emprende",
+   "ambito": "Zaragoza",
+   "nuts": "ES243",
+   "importe": 66115.7,
+   "cpvs": [
+    "79952000",
+    "79340000",
+    "92111000",
+    "92211000"
+   ],
+   "expediente": "FAE_2026_00003",
+   "fin": "2027-01-14",
+   "plazo": "14/01/2027 23:59",
+   "actualizado": "2026-12-30T15:50:04.694+01:00",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KpDtdILucDgeIBJRHQiPkQ%3D%3D",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2026-12-31"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21232573",
+   "titulo": "Concesión demanial de uso privativo para la explotación del edificio municipal de la Estación de Invierno de Lunada (destinado a bar-restaurante y refugio) y sus instalaciones complementarias (almacenes y garajes), bienes todos ellos de titularidad municipal que ostentan la calificación jurídica de dominio público (bienes demaniales).",
+   "organo": "Alcaldía del Ayuntamiento de Espinosa de los Monteros",
+   "ambito": "Burgos",
+   "nuts": "ES412",
+   "importe": 2500.0,
+   "cpvs": [
+    "92000000"
+   ],
+   "expediente": "922/2026",
+   "fin": "2027-02-11",
+   "plazo": "11/02/2027 23:59",
+   "actualizado": "2026-12-30T14:38:06.485+01:00",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wC2FGQZYu3ZeKgd8LfVV9g%3D%3D",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2026-12-31"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21232576",
+   "titulo": "Organización integral del evento Gran Gala Drag del Ayuntamiento de Torremolinos",
+   "organo": "Concejalía Delegada en Materia de Contratación del Ayuntamiento de Torremolinos",
+   "ambito": "Málaga",
+   "nuts": "ES617",
+   "importe": 28000.0,
+   "cpvs": [
+    "79952000"
+   ],
+   "expediente": "24755/2026",
+   "fin": "2027-01-15",
+   "plazo": "15/01/2027 23:59",
+   "actualizado": "2026-12-30T14:34:02.882+01:00",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7ttH1HnZIyxq1DdmE7eaXg%3D%3D",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2026-12-31"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21232623",
+   "titulo": "Servicio de instalación, montaje y desmontaje de infraestructuras, producción y prestación de los servicios complementarios en espectáculos a celebrar en las fiestas de la Magdalena 2027",
+   "organo": "Consejo Rector del Patronato Municipal de Fiestas del Ayuntamiento de Castellón",
+   "ambito": "Castellón/Castelló",
+   "nuts": "ES522",
+   "importe": 29000.0,
+   "cpvs": [
+    "71356000",
+    "45223800",
+    "92370000"
+   ],
+   "expediente": "637/2026",
+   "fin": "2027-01-15",
+   "plazo": "15/01/2027 23:59",
+   "actualizado": "2026-12-30T13:57:14.617+01:00",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6CA76uq9v43i0Kd8%2Brcp6w%3D%3D",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2026-12-31"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21232646",
+   "titulo": "Servicios de Vídeos Informativos para la cobertura de actos de agenda de la Diputación de Sevilla",
+   "organo": "Presidencia de la Diputación Provincial de Sevilla",
+   "ambito": "",
+   "nuts": "ES618",
+   "importe": 69750.0,
+   "cpvs": [
+    "92100000"
+   ],
+   "expediente": "2026/000840-PEAS",
+   "fin": "2027-01-29",
+   "plazo": "29/01/2027 23:59",
+   "actualizado": "2026-12-30T13:45:53.350+01:00",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=b0DvXJ670qhxseVhcqrkhw%3D%3D",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2026-12-31"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21232654",
+   "titulo": "El objeto del contrato será la prestación del servicio de Dirección, Organización, Programación, Realización Artística y Técnica, Gestión, Comunicación, Ejecución y Liquidación de todas las actividades a realizar para la celebración de la XLI Edición del Festival de Teatro Clásico de Alcántara, año 2027.",
+   "organo": "Alcaldía del Ayuntamiento de Alcántara",
+   "ambito": "Cáceres",
+   "nuts": "ES432",
+   "importe": 185000.0,
+   "cpvs": [
+    "79953000"
+   ],
+   "expediente": "306/2026 Ayuntamiento de Alcántara",
+   "fin": "2027-01-19",
+   "plazo": "19/01/2027 23:59",
+   "actualizado": "2026-12-30T13:41:56.887+01:00",
+   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wWUfIqyIECV9Zh%2FyRJgM8w%3D%3D",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2026-12-31"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21242435",
+   "titulo": "Servei d’atenció al públic, venda d’entrades i botiga, visites guiades i execució de tallers Museu Molí Paperer de Capellades",
+   "organo": "Ajuntament de Capellades",
+   "ambito": "Cataluña",
+   "nuts": "ES511",
+   "importe": 128512.29,
+   "cpvs": [
+    "92521000"
+   ],
+   "expediente": "2026/1800",
+   "fin": "2027-01-20",
+   "plazo": "20/01/2027 23:59",
+   "actualizado": "2026-12-31T12:01:01.371+01:00",
+   "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/a530ecef-e870-490b-8de7-6756a4735a48/300973288",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2027-01-01"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21236669",
+   "titulo": "L’objecte de la present contractació és la prestació del servei de recollida, transport i destrucció de documentació municipal que no formi part de l’expedient administratiu, de caràcter confidencial i que, segons la normativa establerta, pugui ser objecte de destrucció a les mateixes oficines, en suport paper i en suport plàstic. Aquest contracte comprèn la prestació del servei periòdic de recollida, transport i destrucció confidencial de documentació en suport paper i en suport plàstic. Aquest servei consistirà en el lliurament inicial de contenidors que acullin documentació confidencial en els suports esmentats a les oficines i equipaments municipals definits en el present plec, i en el servei de substitució periòdica dels contenidors, a més, que inclourà la retirada, el transport i la destrucció confidencial de la documentació dipositada als contenidors retirats i el retorn del certificat de destrucció segura als responsables del contracte. En el marc d’aquest servei, el contractista seleccionat entregarà les claus dels contenidors a la responsable del contracte, per tal de poder-los obrir en cas de necessitat amb la finalitat de recuperar aquella informació que per error s’hi hagués dipositat i no fos susceptible d’eliminació.",
+   "organo": "Ajuntament de Reus",
+   "ambito": "Cataluña",
+   "nuts": "ES514",
+   "importe": 12296.0,
+   "cpvs": [
+    "92512100"
+   ],
+   "expediente": "CONSER-0356/2026",
+   "fin": "2027-01-18",
+   "plazo": "18/01/2027 23:59",
+   "actualizado": "2026-12-30T16:08:10.708+01:00",
+   "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/7d074f73-fbdf-47e6-a7df-07d15a0092b7/300985626",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2026-12-31"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21236699",
+   "titulo": "Contratación de servicio de creatividad,diseño y producción de piezas audiovisuales para el posicionamiento de Donostia / San sebastiaán como destino Mice",
+   "organo": "San Sebastián Turismo-Donostia Turismoa S.A.-Director-Gerente",
+   "ambito": "País Vasco",
+   "nuts": "ES212",
+   "importe": 41322.31,
+   "cpvs": [
+    "92111200"
+   ],
+   "expediente": "DT_010_26 MICE",
+   "fin": "2027-01-21",
+   "plazo": "21/01/2027 11:00",
+   "actualizado": "2026-12-30T15:11:57.589+01:00",
+   "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767054/es_doc/index.html",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2026-12-31"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21236779",
+   "titulo": "Creación de actividades formativas a medida y provisión de cursos por catálogo para la ampliación de la oferta formativa del proyecto de autoformación para el personal al servicio de la Comunidad de Madrid (2 lotes)",
+   "organo": "Consejería de Economía, Hacienda y Empleo",
+   "ambito": "Comunidad de Madrid",
+   "nuts": "ES300",
+   "importe": 381428.0,
+   "cpvs": [
+    "72212931",
+    "80511000",
+    "92111100"
+   ],
+   "expediente": "A/SER-050041/2026",
+   "fin": "2027-01-15",
+   "plazo": "15/01/2027 23:59",
+   "actualizado": "2026-12-30T11:26:51.192+01:00",
+   "enlace": "https://contratos-publicos.comunidad.madrid/contrato-publico/creacion-actividades-formativas-medida-provision-cursos-catalogo-ampliacion-2",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2026-12-31"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21200124",
+   "titulo": "Servicios para la organización y preparación de los actos institucionales del día de la Comunidad de Madrid 2027 (Dos lotes)",
+   "organo": "Consejería de Presidencia, Justicia y Administración Local",
+   "ambito": "Comunidad de Madrid",
+   "nuts": "ES300",
+   "importe": 183801.57,
+   "cpvs": [
+    "55300000",
+    "79952000"
+   ],
+   "expediente": "A/SER-045323/2026",
+   "fin": "2027-01-14",
+   "plazo": "14/01/2027 23:59",
+   "actualizado": "2026-12-30T10:41:22.162+01:00",
+   "enlace": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-organizacion-preparacion-actos-institucionales-dia-comunidad-madrid-2027",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2026-12-24"
+  },
+  {
+   "tipo": "licitacion",
+   "id": "placsp-21236824",
+   "titulo": "Contratación de una entidad que gestione los servicios y actividades de las “COLONIAS de VERANO”, entidad que actuará en coordinación y aprobación del Coordinador de infancia y juventud y la Comisión de Cultura.",
+   "organo": "Ayuntamiento de Eibar-Alcalde del Ayuntamiento de Eibar",
+   "ambito": "País Vasco",
+   "nuts": "ES212",
+   "importe": 254595.08,
+   "cpvs": [
+    "92300000"
+   ],
+   "expediente": "2026097EI",
+   "fin": "2027-02-09",
+   "plazo": "09/02/2027 18:00",
+   "actualizado": "2026-12-30T09:12:38.341+01:00",
+   "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso777114/es_doc/index.html",
+   "fuente": "PLACSP",
+   "vista_por_primera_vez": "2026-12-31"
+  }
+ ]
+}

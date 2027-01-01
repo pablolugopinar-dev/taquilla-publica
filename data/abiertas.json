@@ -1,184 +1,6 @@
 [
  {
   "tipo": "licitacion",
-  "id": "placsp-21145555",
-  "titulo": "Servicio de producción integral de las fiestas patronales en honor a San Vicente",
-  "organo": "Junta de Gobierno Local del Ayuntamiento de Paracuellos de Jarama",
-  "ambito": "Madrid",
-  "nuts": "ES300",
-  "importe": 27000.0,
-  "cpvs": [
-   "79952100"
-  ],
-  "expediente": "9480/2026",
-  "fin": "2026-12-31",
-  "plazo": "31/12/2026 23:59",
-  "actualizado": "2026-12-17T14:50:04.130+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nEbxSwV1yZhVq4S9zvaQpQ%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-23"
- },
- {
-  "tipo": "licitacion",
-  "id": "placsp-21178245",
-  "titulo": "Servicio de Organización de las Jornadas de Puertas Abiertas del Palacio de Exposiciones y Congresos de Dos Hermanas",
-  "organo": "Junta de Gobierno del Ayuntamiento de Dos Hermanas",
-  "ambito": "Sevilla",
-  "nuts": "ES618",
-  "importe": 309917.36,
-  "cpvs": [
-   "79952000",
-   "92312100"
-  ],
-  "expediente": "2026000081",
-  "fin": "2026-12-31",
-  "plazo": "31/12/2026 23:59",
-  "actualizado": "2026-12-29T12:53:27.416+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=psQmsenjK92zz8fXU2i3eQ%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-23"
- },
- {
-  "tipo": "licitacion",
-  "id": "placsp-21178566",
-  "titulo": "Servicio madrugadores y servicio de apoyo al Centro de Día de Menores del Concejo de El Franco",
-  "organo": "Alcaldía del Ayuntamiento de El Franco",
-  "ambito": "Asturias",
-  "nuts": "ES120",
-  "importe": 17500.0,
-  "cpvs": [
-   "92331210"
-  ],
-  "expediente": "81760F",
-  "fin": "2026-12-31",
-  "plazo": "31/12/2026 23:59",
-  "actualizado": "2026-12-16T18:54:45.997+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OOSaUF0EC9Y%2FbjW6njtWLw%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-23"
- },
- {
-  "tipo": "licitacion",
-  "id": "placsp-21178670",
-  "titulo": "Servicio de prensa, comunicación e información municipal.",
-  "organo": "Junta de Gobierno Local del Ayuntamiento de Argamasilla de Alba",
-  "ambito": "Ciudad Real",
-  "nuts": "ES422",
-  "importe": 36751.26,
-  "cpvs": [
-   "79960000",
-   "92312211",
-   "79416200",
-   "79970000",
-   "79340000",
-   "92400000"
-  ],
-  "expediente": "15/2026 SER-PAS",
-  "fin": "2026-12-31",
-  "plazo": "31/12/2026 15:00",
-  "actualizado": "2026-12-16T14:23:13.139+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=X11AdkgKlDZ%2FR5QFTlaM4A%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-23"
- },
- {
-  "tipo": "licitacion",
-  "id": "placsp-21178813",
-  "titulo": "Servicios para la organización, promoción y desarrollo de la ruta de la tapa de Benalmádena.",
-  "organo": "Concejalía de Hacienda del Ayuntamiento de Benalmádena",
-  "ambito": "Málaga",
-  "nuts": "ES617",
-  "importe": 19834.68,
-  "cpvs": [
-   "79952100"
-  ],
-  "expediente": "2026/21415V",
-  "fin": "2026-12-31",
-  "plazo": "31/12/2026 23:59",
-  "actualizado": "2026-12-16T13:09:19.154+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kLjyP1raEiBq1DdmE7eaXg%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-23"
- },
- {
-  "tipo": "licitacion",
-  "id": "placsp-21178852",
-  "titulo": "Programación, coordinación y ejecución de las Fiestas de Fuencarral 2027.",
-  "organo": "Distrito de Fuencarral-El Pardo",
-  "ambito": "Madrid",
-  "nuts": "ES300",
-  "importe": 77752.35,
-  "cpvs": [
-   "79952100"
-  ],
-  "expediente": "300/2026/03358",
-  "fin": "2026-12-31",
-  "plazo": "31/12/2026 23:59",
-  "actualizado": "2026-12-16T12:55:16.033+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=c60rpuQv56JPpzdqOdhuWg%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-23"
- },
- {
-  "tipo": "licitacion",
-  "id": "placsp-21179589",
-  "titulo": "Asistencia técnica para la organización de la 3ª Feria Tecnológica Provincial",
-  "organo": "Presidencia de la Diputación de Badajoz",
-  "ambito": "",
-  "nuts": "ES431",
-  "importe": 50000.0,
-  "cpvs": [
-   "79950000"
-  ],
-  "expediente": "659/26",
-  "fin": "2026-12-31",
-  "plazo": "31/12/2026 14:00",
-  "actualizado": "2026-12-15T11:11:51.012+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jFsmRLcjAUp9PLkba5eRog%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-23"
- },
- {
-  "tipo": "licitacion",
-  "id": "placsp-21179599",
-  "titulo": "Servicios de apoyo a la organización de eventos culturales.",
-  "organo": "Junta de Gobierno Local del Ayuntamiento de Cartagena",
-  "ambito": "Murcia",
-  "nuts": "ES620",
-  "importe": 45000.0,
-  "cpvs": [
-   "79952100"
-  ],
-  "expediente": "SE2026/65",
-  "fin": "2026-12-31",
-  "plazo": "31/12/2026 23:59",
-  "actualizado": "2026-12-29T11:04:43.474+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Tuvm7ofNrQ5SYrkJkLlFdw%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-23"
- },
- {
-  "tipo": "licitacion",
-  "id": "placsp-21179624",
-  "titulo": "Programa por lotes de actividades de turismo en entornos acuáticos de la provincia 2027",
-  "organo": "Presidencia de la Diputación de Badajoz",
-  "ambito": "",
-  "nuts": "ES431",
-  "importe": 168300.0,
-  "cpvs": [
-   "92000000",
-   "79340000"
-  ],
-  "expediente": "679/26",
-  "fin": "2026-12-31",
-  "plazo": "31/12/2026 14:00",
-  "actualizado": "2026-12-15T10:46:25.949+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YKZWUjDXQyaLAncw3qdZkA%3D%3D",
-  "fuente": "PLACSP",
-  "vista_por_primera_vez": "2026-12-23"
- },
- {
-  "tipo": "licitacion",
   "id": "placsp-21154172",
   "titulo": "Servicio de acciones y actividades relacionadas con el submarinismo, que pongan en valor turístico el litoral de la Ciudad Autónoma de Ceuta.",
   "organo": "Consejo de Administración de Servicios Turísticos de Ceuta, S.L.",
@@ -2816,6 +2638,26 @@
   "vista_por_primera_vez": "2026-12-31"
  },
  {
+  "tipo": "licitacion",
+  "id": "placsp-21241556",
+  "titulo": "servicio de organización y producción de los eventos XXXIV, XXXV y XXXVI Concurso de Vinos de Guía de Isora, correspondientes a las anualidades 2027, 2028 y 2029.",
+  "organo": "Alcaldía del Ayuntamiento de Guía de Isora",
+  "ambito": "Tenerife",
+  "nuts": "ES709",
+  "importe": 98878.73,
+  "cpvs": [
+   "79952100",
+   "79952000"
+  ],
+  "expediente": "10916/2026",
+  "fin": "2027-01-14",
+  "plazo": "14/01/2027 23:59",
+  "actualizado": "2026-12-30T22:33:55.560+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tPAK8swDvXP5Rey58Yagpg%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2027-01-01"
+ },
+ {
   "tipo": "ayuda",
   "id": "bdns-947675",
   "num": "947675",
@@ -3168,6 +3010,26 @@
   "enlace": "https://contratos-publicos.comunidad.madrid/contrato-publico/creacion-actividades-formativas-medida-provision-cursos-catalogo-ampliacion-2",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-31"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21241431",
+  "titulo": "Servicio de actividades y ocio juvenil del Área de Juventud de la Concejalía de Educación y Cultutra",
+  "organo": "Junta de Gobierno del Ayuntamiento Las Rozas",
+  "ambito": "Madrid",
+  "nuts": "ES300",
+  "importe": 148583.28,
+  "cpvs": [
+   "80500000",
+   "92300000"
+  ],
+  "expediente": "43192/2026",
+  "fin": "2027-01-15",
+  "plazo": "15/01/2027 23:59",
+  "actualizado": "2026-12-31T13:59:59.191+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8G9vq3BkJeVJ8Trn0ZPzLw%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2027-01-01"
  },
  {
   "tipo": "licitacion",
@@ -3758,6 +3620,25 @@
   "enlace": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261222133013A2694D71",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-23"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21242435",
+  "titulo": "Servei d’atenció al públic, venda d’entrades i botiga, visites guiades i execució de tallers Museu Molí Paperer de Capellades",
+  "organo": "Ajuntament de Capellades",
+  "ambito": "Cataluña",
+  "nuts": "ES511",
+  "importe": 128512.29,
+  "cpvs": [
+   "92521000"
+  ],
+  "expediente": "2026/1800",
+  "fin": "2027-01-20",
+  "plazo": "20/01/2027 23:59",
+  "actualizado": "2026-12-31T12:01:01.371+01:00",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/a530ecef-e870-490b-8de7-6756a4735a48/300973288",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2027-01-01"
  },
  {
   "tipo": "ayuda",
@@ -4876,6 +4757,28 @@
   "vista_por_primera_vez": "2026-12-31"
  },
  {
+  "tipo": "licitacion",
+  "id": "placsp-21241422",
+  "titulo": "Servicios necesarios para la promoción, comunicación y difusión turística de la provincia de Cuenca",
+  "organo": "Presidencia de la Diputación Provincial de Cuenca",
+  "ambito": "Cuenca",
+  "nuts": "ES423",
+  "importe": 343850.0,
+  "cpvs": [
+   "79341400",
+   "72413000",
+   "92111200",
+   "79342000"
+  ],
+  "expediente": "74P/26",
+  "fin": "2027-01-29",
+  "plazo": "29/01/2027 14:00",
+  "actualizado": "2026-12-31T16:21:02.773+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WdFU1fQeEmh4zIRvjBVCSw%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2027-01-01"
+ },
+ {
   "tipo": "ayuda",
   "id": "bdns-947483",
   "num": "947483",
@@ -5116,6 +5019,25 @@
   "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ve5C3ftmXp2P%2Bo96UAV7cQ%3D%3D",
   "fuente": "PLACSP",
   "vista_por_primera_vez": "2026-12-23"
+ },
+ {
+  "tipo": "licitacion",
+  "id": "placsp-21241498",
+  "titulo": "Servicio de montaje, mantenimiento y desmontaje de la exposición Isabel Farnesio. Cinco veces reina, en la Galería de las Colecciones Reales Madrid",
+  "organo": "Consejo de Administración del Patrimonio Nacional",
+  "ambito": "España",
+  "nuts": "ES",
+  "importe": 214876.03,
+  "cpvs": [
+   "79950000"
+  ],
+  "expediente": "202670PA0609",
+  "fin": "2027-02-02",
+  "plazo": "02/02/2027 23:59",
+  "actualizado": "2026-12-31T09:58:52.498+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9jEHx0ObUOSdkQsA7ROvsg%3D%3D",
+  "fuente": "PLACSP",
+  "vista_por_primera_vez": "2027-01-01"
  },
  {
   "tipo": "ayuda",
